@@ -48,7 +48,7 @@ if(arcadePath()){$('#arcadeStatus').textContent='Ouvrir'}
 
 /* Local study organisation. Independent from all original course/account/mastery stores. */
 let ORGANISER_KEY=null;
-const STUDY_KINDS={bipolar:{label:'BipolarLab',icon:'folder',href:'courses/bipolar/index.html'},writing:{label:'Rédaction d’observation',icon:'pen',href:'courses/bipolar/index.html?mission=atelier'},revision:{label:'Révisions',icon:'book',href:'revision.html'},arcade:{label:'Psy Arcade',icon:'cards'},blouse:{label:'Challenge de la blouse',icon:'coat',href:'blouse.html'},pageblanche:{label:'La page blanche',icon:'pen',href:'page-blanche.html'}};
+const STUDY_KINDS={bipolar:{label:'BipolarLab',icon:'folder',href:'courses/bipolar/index.html'},writing:{label:'Rédaction d’observation',icon:'pen',href:'courses/bipolar/index.html?mission=atelier'},revision:{label:'Révisions',icon:'book',href:'revision.html'},arcade:{label:'Psy Arcade',icon:'cards'},liaison:{label:'Liaison Link · Psychiatrie de liaison',icon:'cards',href:'arcade/liaison-link/index.html'},blouse:{label:'Challenge de la blouse',icon:'coat',href:'blouse.html'},pageblanche:{label:'La page blanche',icon:'pen',href:'page-blanche.html'}};
 const dateKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const todayKey=()=>dateKey(new Date());
 const keyDate=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d,12)};
