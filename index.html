@@ -1,137 +1,74 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#fffaf1">
-<title>PsyLab</title>
-<script>(function(){const l=String(localStorage.getItem('psylab_lang_v59')||'fr').toLowerCase();document.documentElement.lang=l.startsWith('en')?'en':'fr';if(new URLSearchParams(location.search).get('preview')==='1')document.documentElement.classList.add('ps-preview')})()</script>
-<link rel="stylesheet" href="psylab-ui.css">
-<link rel="stylesheet" href="psylab-auth-v76.css">
-<link rel="stylesheet" href="psylab-home-v77.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="theme-color" content="#173b30"><title>PSYLAB — Le cabinet des possibles</title>
+<link rel="stylesheet" href="psylab-accueil-v1.css?v=1">
 </head>
-<body class="ps59-auth-pending">
-<section class="ps-auth ps66-auth ps-auth-v76" id="authGate" aria-label="Connexion PsyLab">
-  <div class="ps-auth-v76-shell">
-    <div class="ps-auth-v76-visual" aria-hidden="true"></div>
-
-    <section class="ps-auth-v76-side">
-      <div class="ps-auth-v76-top">
-        <a class="ps-auth-v76-logo" href="index.html" aria-label="PsyLab">
-          <svg viewBox="0 0 48 48" aria-hidden="true">
-            <path d="M24 11c-2-6-11-6-13 1-5 1-6 8-2 11-3 4 0 10 5 10 1 5 8 6 10 1z"></path>
-            <path d="M24 11c2-6 11-6 13 1 5 1 6 8 2 11 3 4 0 10-5 10-1 5-8 6-10 1z"></path>
-            <path d="M17 15c3 1 4 3 4 6M31 15c-3 1-4 3-4 6M15 26c3-1 5 0 6 3M33 26c-3-1-5 0-6 3M24 12v24"></path>
-          </svg>
-          <span>PsyLab</span>
-        </a>
-        <div class="ps-auth-tools"><div class="ps-lang ps66-lang"><button data-lang-fr>FR</button><button data-lang-en>EN</button></div></div>
-      </div>
-
-      <div class="ps-auth-v76-intro">
-        <div class="ps-auth-v76-tagline"><span data-copy="fr">APPRENDRE · S’ENTRAÎNER · PROGRESSER</span><span data-copy="en">LEARN · PRACTISE · PROGRESS</span></div>
-        <h1><span data-copy="fr">Penser clinique,<br>un pas plus loin.</span><span data-copy="en">Think clinically,<br>one step further.</span></h1>
-      </div>
-
-      <div class="ps-auth-v76-mobile-visual" aria-hidden="true"></div>
-
-      <div class="ps-auth-v76-card">
-        <div class="ps-auth-tabs ps66-auth-tabs" role="tablist" aria-label="Connexion ou inscription">
-          <button class="active" data-auth-tab="login" data-i18n="signin">Connexion</button>
-          <button data-auth-tab="signup" data-i18n="signup">Inscription</button>
-        </div>
-
-        <div class="ps-auth-pane ps66-auth-pane active" data-auth-pane="login">
-          <label><span data-i18n="email">Adresse e-mail</span><span class="ps-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg><input autocomplete="email" id="loginEmail" type="email" placeholder="Votre email"></span></label>
-          <label><span data-i18n="password">Mot de passe</span><span class="ps-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="10" width="14" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg><input autocomplete="current-password" id="loginPassword" type="password" placeholder="Votre mot de passe"></span></label>
-          <button class="ps-auth-primary" id="loginBtn" data-i18n="signin"><span data-copy="fr">Se connecter</span><span data-copy="en">Sign in</span><b>→</b></button>
-          <div class="ps-social ps66-social-block" data-social-block="login"><div class="ps-or"><span data-copy="fr">ou</span><span data-copy="en">or</span></div><button data-oauth="google" type="button"><b>G</b><span data-i18n="google">Continuer avec Google</span></button><button data-oauth="apple" type="button"><b></b><span data-i18n="apple">Continuer avec Apple</span></button></div>
-          <div class="ps-auth-switch"><span data-copy="fr">Pas encore de compte ?</span><span data-copy="en">No account yet?</span><button type="button" data-jump-auth="signup"><span data-copy="fr">Créer un compte</span><span data-copy="en">Create an account</span> →</button></div>
-        </div>
-
-        <div class="ps-auth-pane ps66-auth-pane" data-auth-pane="signup">
-          <label><span data-i18n="email">Adresse e-mail</span><span class="ps-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg><input autocomplete="email" id="signupEmail" type="email" placeholder="Votre email"></span></label>
-          <label><span data-i18n="password">Mot de passe</span><span class="ps-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="10" width="14" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg><input autocomplete="new-password" id="signupPassword" type="password" placeholder="8 caractères minimum"></span></label>
-          <button class="ps-auth-primary" id="signupBtn" data-i18n="create_space"><span data-copy="fr">Créer mon compte</span><span data-copy="en">Create my account</span><b>→</b></button>
-          <div class="ps-social ps66-social-block" data-social-block="signup"><div class="ps-or"><span data-copy="fr">ou</span><span data-copy="en">or</span></div><button data-oauth="google" type="button"><b>G</b><span data-i18n="google">Continuer avec Google</span></button><button data-oauth="apple" type="button"><b></b><span data-i18n="apple">Continuer avec Apple</span></button></div>
-          <div class="ps-auth-switch"><span data-copy="fr">Déjà inscrit ?</span><span data-copy="en">Already registered?</span><button type="button" data-jump-auth="login"><span data-copy="fr">Se connecter</span><span data-copy="en">Sign in</span> →</button></div>
-        </div>
-
-        <div class="ps59-auth-message" id="authMessage" aria-live="polite"></div>
-      </div>
-    </section>
-  </div>
+<body>
+<a class="skip-link" href="#publicView" id="skipHome">Aller au contenu</a>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V4h7l3 3h8v13H3Z M3 10h18"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4h6l3 2 3-2h6v15h-6l-3 2-3-2H3Z M12 6v15"/></symbol>
+<symbol id="i-cards" viewBox="0 0 24 24"><path d="m3 6 11-3 5 15-11 3Z M10 3h10v15 M9 10l3-2 3 4-3 2Z"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 2-6L17 3l4 4-11 11Z M14 6l4 4 M4 20l6-2"/></symbol>
+<symbol id="i-branch" viewBox="0 0 24 24"><path d="M12 21V9 M5 4v7l7 5 7-5V4 M2 4h6 M16 4h6 M9 3h6 M12 3v6"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M4 20 18 6 M5 16C0 4 12 4 21 3c-1 9-1 19-13 15 M11 13l-1-5 M14 10l5 1"/></symbol>
+<symbol id="i-coat" viewBox="0 0 24 24"><path d="m8 3 4 3 4-3 4 4-2 4 2 10H4l2-10-2-4Z M8 3l1 7 3-4 3 4 1-7 M12 6v15 M5 14h4v3H5 M15 14h4v3h-4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-3a8 8 0 0 1 16 0v3"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m2 10 10-8 10 8 M5 8v13h14V8 M10 21v-7h4v7"/></symbol>
+<symbol id="i-bipolar" viewBox="0 0 24 24"><path d="M17 3a9 9 0 1 0 4 15A9 9 0 0 1 17 3Z M15 4l6 1 M19 1l-1 5"/></symbol>
+<symbol id="i-psychosis" viewBox="0 0 24 24"><path d="m12 2 9 10-9 10L3 12Z M12 2v20 M3 12h18 M6 7l12 10 M18 7 6 17"/></symbol>
+<symbol id="i-ocd" viewBox="0 0 24 24"><path d="M19 8a8 8 0 0 0-13-3L3 8 M3 3v5h5 M5 16a8 8 0 0 0 13 3l3-3 M21 21v-5h-5"/></symbol>
+<symbol id="i-mood" viewBox="0 0 24 24"><path d="M3 16h16a4 4 0 0 0 0-8 6 6 0 0 0-11-2 5 5 0 0 0-5 10Z M6 20h3 M13 20h4"/></symbol>
+<symbol id="i-anxiety" viewBox="0 0 24 24"><path d="M2 8c4-8 4 8 8 0s4 8 8 0 4 0 4 0 M2 16c4-8 4 8 8 0s4 8 8 0 4 0 4 0"/></symbol>
+<symbol id="i-addiction" viewBox="0 0 24 24"><path d="m8 15-2 2a4 4 0 0 1-6-5l5-5a4 4 0 0 1 6 1 M16 9l2-2a4 4 0 0 1 6 5l-5 5a4 4 0 0 1-6-1 M8 16l8-8"/></symbol>
+</defs></svg>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="#" data-top>PSYLAB<small>L’atelier de psychiatrie clinique</small></a><nav class="main-nav" aria-label="Navigation principale"><button data-policy>Notre charte IA</button></nav><div class="header-actions"><button class="login-link public-only" data-auth="login">Se connecter</button><button class="btn cream public-only" data-auth="signup">Créer mon compte</button><button class="user-chip private-only" data-profile aria-label="Mon profil" hidden><svg class="ico"><use href="#i-user"/></svg></button><button class="login-link private-only" data-logout hidden>Déconnexion</button><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu">Menu</button></div></div><nav class="mobile-menu" id="mobileMenu" aria-label="Navigation mobile" hidden><button class="login-link" data-auth="login">Se connecter</button><button class="login-link" data-policy>Notre charte IA</button></nav></header>
+<main id="publicView">
+<section class="room" aria-label="Bienvenue dans PSYLAB"><div class="wrap public-hero"><div class="welcome-copy"><div class="eyebrow">Observer · Raisonner · Rédiger</div><h1>Penser clinique,<br><em>un pas plus loin.</em></h1><p>Un dossier à explorer. Une observation à construire. Une énigme à résoudre.<br>Bienvenue dans votre atelier de psychiatrie clinique.</p><div class="actions"><button class="btn cream" data-auth="login">Entrer dans PSYLAB</button><button class="text-link" data-auth="login">J’ai déjà un compte</button></div><div class="audience"><svg class="ico"><use href="#i-user"/></svg>Conçu pour les résidents en psychiatrie.</div></div><div class="stage" aria-label="Les objets de l’atelier sont interactifs"><div class="stage-note"><small>Note de méthode</small>Comprendre avant<br>de mémoriser.</div><button class="stage-ticket" data-auth="login"><small>Le Vestiaire</small>La blouse<br>se mérite.</button><button class="stage-folder" data-auth="login" aria-label="Se connecter pour ouvrir le cabinet"><span class="paperclip" aria-hidden="true"></span><span class="paper"><small>Les dossiers de PSYLAB</small><strong>Les Labs</strong><span style="font-size:13px">L’indice. Le mot juste.<br>Le raisonnement.</span></span><span class="folder-front">Ouvrir le cabinet<svg class="ico"><use href="#i-folder"/></svg></span></button><button class="stage-arcade arcade-box" data-auth="login" aria-label="Se connecter pour découvrir Psy Arcade"><small>Le plaisir de comprendre</small><strong>Psy<br>Arcade</strong><span class="wood-tiles" aria-hidden="true"><i>P</i><i>S</i><i>Y</i><i>?</i></span><span class="box-caption">La salle de jeux arrive.</span></button><p class="stage-caption">L’atelier vous attend derrière la connexion.</p></div></div><div class="public-policy"><svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg><p>Conçu avec l’assistance de l’IA, sous direction médicale. La validation scientifique reste une responsabilité humaine.</p><button class="text-link" data-policy>Notre charte IA</button></div></section></main>
+<main id="privateView" hidden>
+<section class="room board-room"><div class="wrap">
+ <div class="board-heading"><div><div class="eyebrow">Mon tableau de bord · <span id="boardDate"></span></div><h1>Un cap pour <em>aujourd’hui.</em></h1><p id="homeIdentity" class="home-identity"></p><p>Votre prochaine séance, vos révisions et votre semaine au même endroit.</p></div><button class="btn cream" data-plan-new>Préparer une séance</button></div>
+ <div class="board-focus-grid">
+  <article class="board-focus" id="resumeFolder"><div class="board-focus-paper"><span class="paperclip" aria-hidden="true"></span><div class="focus-top"><span class="eyebrow">Mon prochain pas</span><div class="budget-switch" role="group" aria-label="Temps disponible"><span>J’ai</span><button data-budget="10" aria-pressed="false">10 min</button><button data-budget="25" aria-pressed="true">25 min</button><button data-budget="45" aria-pressed="false">45 min</button></div></div><div id="nextPlan"></div></div></article>
+  <aside class="board-goal"><div class="eyebrow">Mon cap de la semaine</div><div class="goal-number"><strong id="goalDone">0</strong><span>/ <b id="goalTarget">3</b> séances</span></div><div class="goal-progress" role="progressbar" aria-label="Séances terminées cette semaine" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" id="goalProgress"><i></i></div><p id="goalMessage">Un cap réaliste, à ajuster à votre rythme.</p><div class="goal-days" id="goalDays" aria-label="Jours avec une séance terminée"></div><button class="text-link" data-plan-goal>Ajuster mon cap</button><small>Les séances sont cochées par vous.<br>Ce compteur ne mesure pas une compétence clinique.</small></aside>
+ </div>
+ <div class="board-under"><span id="boardLocalStatus">Votre organisation est enregistrée dans ce navigateur.</span><button class="text-link" data-plan-export>Exporter mon planning</button></div>
+</div></section>
+<section class="board-organise wrap" aria-label="Organisation du travail">
+ <article class="agenda-panel"><div class="panel-title"><div><div class="eyebrow">Faire de la place à son travail</div><h2>Ma semaine.</h2></div><div class="week-nav"><button data-week="-1" aria-label="Semaine précédente">‹</button><button data-week-today>Aujourd’hui</button><button data-week="1" aria-label="Semaine suivante">›</button></div></div><p id="weekRange" class="week-range"></p><div id="weekStrip" class="week-strip"></div><div class="day-heading"><h3 id="selectedDayLabel"></h3><button class="text-link" data-plan-new data-selected-day>Ajouter une séance</button></div><div id="weekList" class="week-list"></div><div class="agenda-summary" id="agendaSummary"></div></article>
+ <aside class="review-panel"><div class="panel-title"><div><div class="eyebrow">Garder le fil</div><h2>À revoir.</h2></div><span id="reviewDue" class="review-count">0</span></div><p class="panel-description">Un terme à préciser, une nuance à reprendre, une observation à retravailler.</p><div id="reviewList" class="review-list"></div><button class="btn outline review-add" data-review-new>Noter un point à revoir</button><p class="board-small">Choisissez vous-même la date de reprise. Aucune maîtrise n’est attribuée automatiquement.</p></aside>
 </section>
-<section class="ps60-onboarding" hidden id="professionalOnboarding"><div class="ps60-onboarding-card"><a class="ps59-brand" href="index.html">Psy<span>Lab</span></a><h2 data-i18n="complete_profile">Compléter votre profil</h2><p data-i18n="complete_profile_sub">Une dernière étape avant d’entrer dans PsyLab.</p><label><span data-i18n="pseudo">Pseudonyme public</span><input id="onboardingPseudo" maxlength="32"></label><label><span data-i18n="status">Statut professionnel</span><select id="onboardingStatus"><option value="">—</option><option data-status-option value="EXTERNE">Externe</option><option data-status-option value="INTERNE">Interne</option><option data-status-option value="R1">Résident R1</option><option data-status-option value="R2">Résident R2</option><option data-status-option value="R3">Résident R3</option><option data-status-option value="R4">Résident R4</option><option data-status-option value="ASSISTANT">Assistant</option><option data-status-option value="PROFESSEUR">Professeur</option></select></label><button class="ps59-btn" data-i18n="save_continue" id="onboardingSave">Enregistrer et continuer</button><div class="ps59-auth-message" id="onboardingMessage"></div></div></section>
-
-<div class="ps-app">
-<header class="ps-topbar ps77-topbar">
-  <a class="ps77-brand" href="index.html" aria-label="PsyLab">
-    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 11c-2-6-11-6-13 1-5 1-6 8-2 11-3 4 0 10 5 10 1 5 8 6 10 1z"></path><path d="M24 11c2-6 11-6 13 1 5 1 6 8 2 11 3 4 0 10-5 10-1 5-8 6-10 1z"></path><path d="M17 15c3 1 4 3 4 6M31 15c-3 1-4 3-4 6M15 26c3-1 5 0 6 3M33 26c-3-1-5 0-6 3M24 12v24"></path></svg>
-    <span><b>PsyLab</b><small>APPRENDRE · S’ENTRAÎNER · PROGRESSER</small></span>
-  </a>
-  <nav class="ps-nav ps77-nav" aria-label="Navigation principale">
-    <a class="active" href="index.html"><svg class="ps77-nav-icon ps77-nav-home" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 10.6 12 3.7l8.4 6.9v9.1a1.4 1.4 0 0 1-1.4 1.4h-4.5v-6.2h-5v6.2H5a1.4 1.4 0 0 1-1.4-1.4v-9.1Z"/></svg><span>Accueil</span></a>
-    <a href="labs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3 3 8l9 5 9-5-9-5Z"></path><path d="m5 10 7 4 7-4v6l-7 4-7-4z"></path></svg><span>Labs</span></a>
-    <a href="maintenance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19V10M10 19V6M16 19v-8M22 19V3"></path></svg><span>Maintien</span></a>
-    <a href="competition.html"><svg class="ps77-nav-icon ps77-nav-trophy" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10v3h3.2v2.1c0 3.3-2.2 5.9-5.4 6.4-.6.6-1.3 1.1-2.1 1.4v2.2h3.2v2H8.1v-2h3.2v-2.2c-.8-.3-1.5-.8-2.1-1.4-3.2-.5-5.4-3.1-5.4-6.4V6.5H7v-3Zm0 5H5.8v.1c0 1.7.8 3.1 2.2 3.8A7.7 7.7 0 0 1 7 8.5Zm10 0a7.7 7.7 0 0 1-1 3.9c1.4-.7 2.2-2.1 2.2-3.8v-.1H17Z"/></svg><span>Le Vestiaire</span></a>
-    <a href="profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg><span>Profil</span></a>
-  </nav>
-  <div class="ps-actions ps77-actions">
-    <button class="ps77-search" type="button" aria-label="Rechercher" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></button>
-    <div class="ps-lang"><button data-lang-fr>FR</button><button data-lang-en>EN</button></div>
-    <a class="ps-user" href="profile.html" aria-label="Profil"><span class="avatar" id="topAvatar">R</span></a>
-  </div>
-</header>
-
-<main class="ps77-home">
-  <section class="ps77-hero">
-    <div class="ps77-hero-shade"></div>
-    <div class="ps77-hero-copy">
-      <h1 id="greeting">Bonjour <span>Nadia</span>,</h1>
-      <p class="ps77-hero-question"><span data-copy="fr">On reprend là où vous en étiez&nbsp;?</span><span data-copy="en">Pick up where you left off?</span></p>
-      <i aria-hidden="true"></i>
-      <p class="ps77-hero-note"><span data-copy="fr">Des contenus cliniques, des cas concrets et des défis<br class="desktop-only"> pour continuer à progresser, à votre rythme.</span><span data-copy="en">Clinical content, concrete cases and challenges<br class="desktop-only"> to keep progressing at your own pace.</span></p>
-      <span id="userMeta" hidden></span><span id="userName" hidden></span><span id="userSub" hidden></span>
-    </div>
-  </section>
-
-  <section class="ps77-section ps77-labs-section">
-    <div class="ps77-section-head">
-      <h2><svg class="ps77-section-icon ps77-labs-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3.5 12 6.4-12 6.4L4 9.9 16 3.5Zm-9.7 11L16 19.7l9.7-5.2 2.3 1.3L16 22.2 4 15.8l2.3-1.3Zm0 6L16 25.7l9.7-5.2 2.3 1.3L16 28.2 4 21.8l2.3-1.3Z"/></svg><span data-copy="fr">Vos Labs</span><span data-copy="en">Your Labs</span></h2>
-      <a href="labs.html"><span data-copy="fr">Voir tous les Labs</span><span data-copy="en">See all Labs</span> <b>→</b></a>
-    </div>
-    <div class="ps77-labs" id="labsGrid"></div>
-  </section>
-
-  <section class="ps77-section ps77-vestiaire-section">
-    <a class="ps77-vestiaire" href="competition.html">
-      <div class="ps77-vestiaire-copy">
-        <div class="ps77-vestiaire-title"><svg class="ps77-trophy-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M11 5h18v5h5v3c0 5.9-3.9 10.6-9.5 11.4-1 1-2.2 1.8-3.5 2.3v3.8h5.5v3.5h-13v-3.5H19v-3.8a10.8 10.8 0 0 1-3.5-2.3C9.9 23.6 6 18.9 6 13v-3h5V5Zm0 9H9.5c.2 2.7 1.5 4.8 3.7 6a12.8 12.8 0 0 1-2.2-6Zm18 0a12.8 12.8 0 0 1-2.2 6c2.2-1.2 3.5-3.3 3.7-6H29Z"/></svg><h2>Le Vestiaire</h2></div>
-        <h3><span data-copy="fr">Relevez le défi, entrez dans la compétition.</span><span data-copy="en">Take the challenge. Enter the competition.</span></h3>
-        <p><span data-copy="fr">Deux challenges. Un classement. À vous de jouer.</span><span data-copy="en">Two challenges. One ranking. Your move.</span></p>
-        <span class="ps77-vestiaire-cta"><span data-copy="fr">Accéder au Vestiaire</span><span data-copy="en">Enter the Vestiaire</span> <b>→</b></span>
-      </div>
-      <div class="ps77-vestiaire-meta"><span><b id="participantCount">—</b> <span data-copy="fr">participants</span><span data-copy="en">participants</span></span><span id="countdown">—</span></div>
-      <span id="weekCase" hidden>Le Faux Évident</span><span id="holderName" hidden></span><span id="holderMeta" hidden></span>
-    </a>
-  </section>
-
-  <section class="ps77-section ps77-maintenance" id="maintenanceCard">
-    <div class="ps77-maint-title"><svg class="ps77-maint-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 25V15M13 25V10M20 25V18M27 25V6"></path></svg><h2>Maintien</h2><span class="ps77-construction"><span data-copy="fr">En cours de construction</span><span data-copy="en">In development</span></span></div>
-    <p id="maintenanceCopy"><span data-copy="fr">Des ressources pour consolider vos acquis et entretenir vos compétences sur le long terme.</span><span data-copy="en">Resources to consolidate learning and maintain skills over time.</span></p>
-  </section>
-  <span id="resumePct" hidden>0%</span><span id="resumeBar" hidden></span><span id="resumeDetail" hidden></span>
+<section class="wrap board-spaces"><div class="section-heading"><div><div class="eyebrow">Travailler, autrement</div><h2>Mes portes d’entrée.</h2></div><p>Votre planning vous donne un cap. Vous gardez le choix de votre activité.</p></div><div class="board-shortcuts"><button data-plan-activity="bipolar"><svg class="ico"><use href="#i-folder"/></svg><span><strong>Les Labs</strong><small>Explorer un dossier clinique</small></span></button><button data-open-arcade-info id="deskArcade"><svg class="ico"><use href="#i-cards"/></svg><span><strong>Psy Arcade</strong><small>Jouer pour comprendre</small></span><span class="shortcut-tag" id="arcadeStatus">À venir</span></button><button data-anchor="vestiaire"><svg class="ico"><use href="#i-coat"/></svg><span><strong>Le Vestiaire</strong><small>Entrer dans le challenge</small></span></button></div><div class="board-mentor"><div class="axone-sprite" id="littleAxone" role="img" aria-label="Dr Axone"></div><button id="mentorPrompt"><p id="mentorSpeech">Un objectif précis vaut mieux qu’une longue liste. Choisissez votre prochain pas.</p><small>Dr Axone · Une autre suggestion ?</small></button><button class="motion-button" id="motionToggle" aria-pressed="false">Pause animation</button></div></section>
+<section class="private-more" id="privateLabs"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Ma bibliothèque clinique</div><h2>Mes univers.</h2></div><button class="text-link" data-arcade="collection">Psy Arcade</button></div><div class="quick-labs" id="quickLabs"></div></div></section>
+<section class="private-challenges" id="privateVestiaire"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Le Vestiaire</div><h2>L’envie de se dépasser.</h2></div><button class="text-link" data-plan-activity="blouse">Planifier un challenge</button></div><div class="challenge-grid" id="privateChallenges"></div></div></section>
 </main>
 
-<nav class="ps-mobile-nav ps77-mobile-nav" aria-label="Navigation mobile">
-<a class="active" href="index.html"><svg class="ps77-nav-icon ps77-nav-home" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 10.6 12 3.7l8.4 6.9v9.1a1.4 1.4 0 0 1-1.4 1.4h-4.5v-6.2h-5v6.2H5a1.4 1.4 0 0 1-1.4-1.4v-9.1Z"/></svg><span>Accueil</span></a>
-<a href="labs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3 3 8l9 5 9-5-9-5Z"></path><path d="m5 10 7 4 7-4v6l-7 4-7-4z"></path></svg><span>Labs</span></a>
-<a href="maintenance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 18V9M10 18V5M16 18v-7M22 18V2"></path></svg><span>Maintien</span></a>
-<a href="competition.html"><svg class="ps77-nav-icon ps77-nav-trophy" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10v3h3.2v2.1c0 3.3-2.2 5.9-5.4 6.4-.6.6-1.3 1.1-2.1 1.4v2.2h3.2v2H8.1v-2h3.2v-2.2c-.8-.3-1.5-.8-2.1-1.4-3.2-.5-5.4-3.1-5.4-6.4V6.5H7v-3Zm0 5H5.8v.1c0 1.7.8 3.1 2.2 3.8A7.7 7.7 0 0 1 7 8.5Zm10 0a7.7 7.7 0 0 1-1 3.9c1.4-.7 2.2-2.1 2.2-3.8v-.1H17Z"/></svg><span>Vestiaire</span></a>
-<a href="profile.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg><span>Profil</span></a>
-</nav>
-<button hidden id="logoutBtn"></button>
-</div>
-<script src="psylab-config.js"></script><script src="course-catalog.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="v60-ui.js"></script><script src="auth-v66.js"></script><script src="platform-v71.js"></script><script>document.addEventListener('click',function(e){const b=e.target.closest('[data-jump-auth]');if(!b)return;const n=b.dataset.jumpAuth;document.querySelectorAll('[data-auth-tab]').forEach(x=>x.classList.toggle('active',x.dataset.authTab===n));document.querySelectorAll('[data-auth-pane]').forEach(x=>x.classList.toggle('active',x.dataset.authPane===n));document.querySelector('.ps-auth-card')?.scrollIntoView({behavior:'smooth',block:'start'});});</script>
+<footer class="site-footer"><div class="wrap footer-inner"><span class="brand">PSYLAB</span><span>Apprendre la psychiatrie. Pratiquer le raisonnement.</span><button class="text-link" data-policy>Notre charte IA</button><small>Un objectif. Un pas de plus.</small></div></footer>
+<nav class="mobile-bottom private-only" aria-label="Raccourcis personnels" hidden><button data-top><svg class="ico"><use href="#i-home"/></svg>Accueil</button><button data-anchor="labs"><svg class="ico"><use href="#i-folder"/></svg>Labs</button><button data-open-arcade-info><svg class="ico"><use href="#i-cards"/></svg>Arcade</button><button data-anchor="vestiaire"><svg class="ico"><use href="#i-coat"/></svg>Vestiaire</button><button data-profile><svg class="ico"><use href="#i-user"/></svg>Profil</button></nav>
+<dialog id="authDialog" aria-labelledby="authTitle">
+ <div class="dialog-top"><span>PSYLAB · Le seuil de l’atelier</span><button class="close-dialog" data-close aria-label="Fermer">×</button></div>
+ <div class="dialog-inner">
+  <div class="eyebrow">Un espace pour apprendre</div><h2 id="authTitle">Bienvenue au cabinet.</h2><p>Retrouvez vos parcours, vos dossiers et vos prochains défis.</p>
+  <div class="auth-tabs" role="tablist" aria-label="Connexion ou inscription"><button role="tab" id="loginTab" data-auth-tab="login" aria-selected="true" aria-controls="loginPane">Se connecter</button><button role="tab" id="signupTab" data-auth-tab="signup" aria-selected="false" aria-controls="signupPane">Créer mon compte</button></div>
+  <form class="auth-form" id="loginForm" aria-labelledby="loginTab"><div id="loginPane" role="tabpanel"><label for="loginEmail">Adresse e-mail</label><input id="loginEmail" name="email" type="email" required autocomplete="email"><label for="loginPassword">Mot de passe</label><input id="loginPassword" name="password" type="password" required autocomplete="current-password"><button class="btn" type="submit" id="loginBtn" disabled>Se connecter</button></div></form>
+  <form class="auth-form" id="signupForm" aria-labelledby="signupTab" hidden><div id="signupPane" role="tabpanel"><label for="signupEmail">Adresse e-mail</label><input id="signupEmail" name="email" type="email" required autocomplete="email"><label for="signupPassword">Mot de passe</label><input id="signupPassword" name="password" type="password" required minlength="8" autocomplete="new-password"><small>8 caractères minimum</small><button class="btn" type="submit" id="signupBtn" disabled>Créer mon compte</button></div></form>
+  <p class="auth-feedback" id="authMessage" role="status" aria-live="polite">Préparation de la connexion…</p>
+  <div class="auth-other" id="socialBlock" hidden><button type="button" data-oauth="google" hidden disabled>Continuer avec Google</button><button type="button" data-oauth="apple" hidden disabled>Continuer avec Apple</button></div>
+  <p class="auth-help">La connexion utilise votre compte PSYLAB habituel. Aucun nouveau compte n’est nécessaire si vous êtes déjà inscrit.</p>
+ </div>
+</dialog>
+<dialog id="onboardingDialog" aria-labelledby="onboardingTitle"><div class="dialog-top"><span>Votre place dans PSYLAB</span><button class="login-link" type="button" data-logout>Se déconnecter</button></div><div class="dialog-inner" id="professionalOnboarding"><div class="eyebrow">Une dernière étape</div><h2 id="onboardingTitle">Compléter votre profil.</h2><form class="auth-form" id="onboardingForm"><label for="onboardingPseudo">Pseudonyme public</label><input id="onboardingPseudo" name="pseudo" minlength="2" maxlength="32" required autocomplete="nickname"><label for="onboardingStatus">Statut professionnel</label><select id="onboardingStatus" name="status" required><option value="">Choisir mon statut</option value="EXTERNE">Externe</option><option value="INTERNE">Interne</option><option value="R1">Résident R1</option><option value="R2">Résident R2</option><option value="R3">Résident R3</option><option value="R4">Résident R4</option><option value="ASSISTANT">Assistant</option><option value="PROFESSEUR">Professeur</option></select><button class="btn" type="submit" id="onboardingSave">Enregistrer et continuer</button><p class="auth-feedback" id="onboardingMessage" role="status" aria-live="polite"></p></form></div></dialog>
+
+<dialog id="infoDialog" aria-labelledby="infoTitle"><div class="dialog-top"><span id="infoEyebrow">Le cabinet PSYLAB</span><button class="close-dialog" data-close aria-label="Fermer">×</button></div><div class="dialog-inner" id="infoContent"></div></dialog>
+<div class="notice" id="notice" role="status" aria-live="polite" hidden></div>
+<noscript><p class="noscript">Activez JavaScript pour vous connecter et utiliser le tableau de bord PSYLAB.</p></noscript>
+<script src="psylab-config.js"></script>
+<script src="course-catalog.js"></script>
+<script src="psylab-home-config.js?v=1"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="psylab-home.js?v=1"></script>
+<script src="psylab-home-auth.js?v=1"></script>
 </body></html>
