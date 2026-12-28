@@ -1,0 +1,3387 @@
+[
+  {
+    "id": "LL-001",
+    "title": "Un changement brutal",
+    "ward": "Pneumologie",
+    "room": "Chambre 12",
+    "level": 2,
+    "patient": "M. A., 76 ans",
+    "intro": "Hospitalisé pour pneumonie. Depuis hier soir, il refuse le masque à oxygène et dit voir des insectes. L’équipe demande « un traitement pour le calmer ».",
+    "call": "Clarifier le changement de comportement, sa chronologie, les constantes et les risques immédiats ; aider l’équipe à traiter la cause plutôt que seulement l’agitation.",
+    "anchors": [
+      "Syndrome confusionnel",
+      "Facteurs somatiques et iatrogènes",
+      "Éléments à relativiser"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "IDE de nuit",
+        [
+          [
+            "À 18 h il conversait normalement ; à 23 h il ne reconnaissait plus sa chambre. Au matin, il est à nouveau plus lucide.",
+            0,
+            "Installation aiguë et fluctuation : arguments majeurs."
+          ],
+          [
+            "Il dit avoir vu des insectes sur les draps.",
+            2,
+            "Hallucinations visuelles compatibles avec un delirium, mais non spécifiques ; elles ne suffisent pas au diagnostic."
+          ]
+        ]
+      ],
+      [
+        "Examen au lit",
+        "Observation psychiatrique",
+        [
+          [
+            "Ne parvient pas à maintenir son attention lors d’une consigne simple ; perd régulièrement le fil.",
+            0,
+            "L’inattention est centrale dans le delirium."
+          ],
+          [
+            "Il est inquiet et cherche à rentrer chez lui.",
+            -1,
+            "Cette inquiétude peut être compréhensible et n’est pas discriminante isolément."
+          ]
+        ]
+      ],
+      [
+        "Courbe clinique",
+        "Dossier somatique",
+        [
+          [
+            "Pneumonie fébrile ; SpO₂ à 88 % malgré l’oxygène prescrit, nouvelle désaturation.",
+            1,
+            "Hypoxémie et infection : facteurs précipitants et urgence somatique."
+          ],
+          [
+            "Natrémie : 132 mmol/L ; à interpréter selon la chronologie et le contexte.",
+            1,
+            "Un trouble métabolique peut contribuer ; il ne suffit pas à expliquer le tableau."
+          ]
+        ]
+      ],
+      [
+        "Ordonnance et entourage",
+        "Pharmacie / proche",
+        [
+          [
+            "Hydroxyzine ajoutée le soir pour l’insomnie.",
+            1,
+            "La charge anticholinergique peut contribuer au delirium."
+          ],
+          [
+            "Son épouse décrit une autonomie habituelle, sans hallucinations anciennes.",
+            0,
+            "Le changement par rapport à l’état de base renforce le diagnostic."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Alerter immédiatement l’équipe pour réévaluer l’oxygénation et la stabilité somatique.",
+        0,
+        "La désaturation prime sur la résolution du puzzle."
+      ],
+      [
+        "Rechercher et traiter les facteurs déclenchants avec les somaticiens ; réviser les médicaments.",
+        0,
+        "Le traitement étiologique est central."
+      ],
+      [
+        "Réorientation, environnement calme, lunettes, présence rassurante, sommeil préservé.",
+        1,
+        "Mesures non pharmacologiques individualisées, dès que possible."
+      ],
+      [
+        "Réévaluer attention, vigilance et sécurité ; transmettre et convenir d’un suivi.",
+        1,
+        "Le delirium fluctue : réévaluations nécessaires."
+      ],
+      [
+        "Conclure à une psychose primaire sur les seules hallucinations.",
+        2,
+        "Les hallucinations sont non spécifiques."
+      ],
+      [
+        "Prescrire systématiquement un sédatif pour supprimer les manifestations.",
+        2,
+        "Pas de sédation systématique : indications et risques doivent être évalués."
+      ]
+    ],
+    "diagnosis": "Delirium probablement multifactoriel, avec hypoxémie à réévaluer immédiatement.",
+    "summary": "L’inattention fluctuante, le changement aigu et la rupture avec l’état habituel priment sur les hallucinations. L’infection, l’hypoxémie, les perturbations métaboliques et la charge médicamenteuse peuvent s’additionner. L’avis doit préciser l’urgence somatique, les mesures de soutien et la réévaluation.",
+    "pitfall": "Ne pas confondre agitation ou hallucinations avec psychose primaire. Une prise en charge symptomatique ne remplace jamais la recherche étiologique.",
+    "refs": [
+      [
+        "ACLP — Delirium, révision 25/02/2025, p. 1–3",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "NICE CG103 — recommandations sur le delirium",
+        "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+      ],
+      [
+        "Oh et al., JAMA 2017",
+        "https://doi.org/10.1001/jama.2017.12067"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Indices syndromiques",
+      "Facteurs somatiques et iatrogènes",
+      "Manifestations peu spécifiques"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Dr du service",
+        [
+          [
+            "Que souhaitez-vous obtenir de notre avis ?",
+            "Nous avons besoin de comprendre ce changement aigu et de sécuriser les soins, pas seulement de calmer le patient.",
+            1,
+            "La demande doit être reformulée et l’urgence somatique traitée en parallèle."
+          ],
+          [
+            "Quel est son état respiratoire actuel ?",
+            "La désaturation persiste malgré l’oxygène ; l’équipe médicale est en train de le réévaluer.",
+            1,
+            "La sécurité respiratoire est prioritaire."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Comment a-t-il évolué pendant la garde ?",
+            "Il répondait correctement puis, à quelques heures d’intervalle, ne savait plus où il était.",
+            0,
+            "Fluctuation de l’attention et de la conscience."
+          ],
+          [
+            "Qu’est-ce qui l’apaise ?",
+            "Il est plus rassuré quand on lui explique où il est et quand son épouse est présente.",
+            2,
+            "Les repères et la présence familière peuvent aider ; ils ne prouvent pas une étiologie."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "M. A.",
+        [
+          [
+            "Pouvez-vous me dire où nous sommes ?",
+            "Chez moi… non, à l’hôpital peut-être. Je n’arrive pas à me concentrer.",
+            0,
+            "Désorientation et difficulté attentionnelle."
+          ],
+          [
+            "Qu’est-ce qui vous inquiète ?",
+            "Ces insectes sur les draps me font peur.",
+            2,
+            "Le vécu perceptif mérite d’être pris au sérieux sans conclure à une psychose primaire."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Son épouse",
+        [
+          [
+            "Comment allait-il avant l’hospitalisation ?",
+            "Il gérait ses affaires seul. Ce changement est apparu à l’hôpital.",
+            0,
+            "L’état de base et la rupture aiguë sont essentiels."
+          ],
+          [
+            "Quels repères pouvons-nous lui apporter ?",
+            "Il porte des lunettes de lecture ; elles sont restées à la maison.",
+            1,
+            "Corriger la privation sensorielle fait partie des mesures de soutien."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        1
+      ],
+      "101": [
+        1
+      ],
+      "110": [
+        0
+      ],
+      "111": [
+        2
+      ],
+      "120": [
+        0
+      ],
+      "121": [
+        2
+      ],
+      "130": [
+        0
+      ],
+      "131": [
+        1
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Delirium",
+        "Psychose primaire",
+        "Trouble neurocognitif préexistant"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 7,
+          "expected": [
+            "+",
+            "?",
+            "-"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Attention et vigilance",
+      "items": [
+        [
+          "Évaluer la concentration",
+          "Perd le fil d’une consigne simple.",
+          2
+        ],
+        [
+          "Comparer les observations dans le temps",
+          "Alternance de périodes lucides et confuses.",
+          0
+        ],
+        [
+          "Vérifier les constantes avec l’équipe",
+          "Désaturation persistante signalée.",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-002",
+    "title": "Trois nuits blanches",
+    "ward": "Médecine interne",
+    "room": "Chambre 21",
+    "level": 2,
+    "patient": "Mme B., 39 ans",
+    "intro": "Hospitalisée pour une poussée inflammatoire. Elle parle sans interruption, veut lancer plusieurs projets et dérange les autres patients la nuit.",
+    "call": "Préciser la chronologie des symptômes et des prescriptions, évaluer les risques et discuter des options avec le médecin qui traite la maladie inflammatoire.",
+    "anchors": [
+      "Tableau maniaque",
+      "Imputabilité médicamenteuse à discuter",
+      "Diagnostics différentiels / limites"
+    ],
+    "docs": [
+      [
+        "Entretien",
+        "Observation psychiatrique",
+        [
+          [
+            "Elle dort deux heures par nuit depuis trois nuits et se sent pourtant pleine d’énergie.",
+            0,
+            "Réduction du besoin de sommeil, distincte d’une insomnie avec fatigue."
+          ],
+          [
+            "Discours accéléré, idées de grandeur, multiplication des projets avec dépenses envisagées.",
+            0,
+            "Association de symptômes maniaques ; apprécier retentissement et durée."
+          ]
+        ]
+      ],
+      [
+        "Prescription",
+        "Dossier thérapeutique",
+        [
+          [
+            "Corticothérapie systémique à forte dose débutée il y a cinq jours.",
+            1,
+            "Exposition médicamenteuse plausible."
+          ],
+          [
+            "Pas d’autre modification médicamenteuse retrouvée à ce stade.",
+            1,
+            "La chronologie est informative mais ne prouve pas l’imputabilité."
+          ]
+        ]
+      ],
+      [
+        "Appel à un proche",
+        "Histoire longitudinale",
+        [
+          [
+            "Le changement est apparu deux jours après le début du traitement.",
+            1,
+            "La temporalité renforce l’hypothèse iatrogène."
+          ],
+          [
+            "Pas d’épisode thymique antérieur connu, selon la sœur.",
+            2,
+            "L’absence d’antécédent connu ne permet pas d’exclure un trouble bipolaire."
+          ]
+        ]
+      ],
+      [
+        "Examen somatique",
+        "Médecin du service",
+        [
+          [
+            "Attention soutenue pendant l’entretien et orientation préservée ; pas de fluctuation signalée.",
+            2,
+            "Rend un delirium moins évocateur ici, sans le rendre impossible."
+          ],
+          [
+            "Elle préfère recevoir sa famille le matin.",
+            -1,
+            "Préférence personnelle non discriminante."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Évaluer immédiatement les risques, le retentissement et la stabilité somatique.",
+        0,
+        "L’intensité et les risques orientent l’urgence."
+      ],
+      [
+        "Contacter le prescripteur pour discuter bénéfices, risques et éventuelle adaptation du corticoïde.",
+        0,
+        "Ne pas interrompre un traitement indispensable unilatéralement."
+      ],
+      [
+        "Compléter l’anamnèse thymique, toxique et médicamenteuse ; suivre l’évolution.",
+        1,
+        "Les données longitudinales affinent le diagnostic."
+      ],
+      [
+        "Discuter un traitement symptomatique individualisé et les conditions de surveillance.",
+        1,
+        "Le choix dépend des comorbidités et de la gravité."
+      ],
+      [
+        "Poser définitivement un trouble bipolaire de type I sans analyse de l’exposition.",
+        2,
+        "Une cause médicamenteuse doit être discutée."
+      ],
+      [
+        "Arrêter d’emblée la corticothérapie sans concertation.",
+        2,
+        "Risque pour la pathologie somatique et, selon l’exposition, pour la fonction surrénalienne."
+      ]
+    ],
+    "diagnosis": "Syndrome maniaque possiblement induit par les corticoïdes.",
+    "summary": "Le tableau clinique et la chronologie justifient une hypothèse iatrogène forte, non une certitude causale. Il faut préciser la durée, la sévérité, les antécédents, les autres causes et les possibilités d’adaptation du traitement somatique. Une prise en charge thymique peut être nécessaire selon le retentissement.",
+    "pitfall": "Ne pas confondre réduction du besoin de sommeil et simple insomnie ; ne pas interrompre les corticoïdes sans discussion médicale.",
+    "refs": [
+      [
+        "Gostoli et al., Corticosteroid-induced manic and/or psychotic symptoms, 2025",
+        "https://doi.org/10.3389/fphar.2025.1628765"
+      ],
+      [
+        "ACLP — Doing a Consult, 24/10/2024, p. 1–4",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Indices thymiques",
+      "Chronologie thérapeutique",
+      "Diagnostics différentiels / limites"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Dr du service",
+        [
+          [
+            "Quand le traitement a-t-il été introduit ?",
+            "La corticothérapie a commencé cinq jours auparavant ; la poussée inflammatoire nécessite encore une prise en charge.",
+            1,
+            "Chronologie et nécessité de concertation avec le prescripteur."
+          ],
+          [
+            "Peut-on revoir la stratégie somatique ?",
+            "Nous pouvons discuter les alternatives et les doses, sans arrêter brutalement le traitement de notre propre initiative.",
+            1,
+            "Réévaluer l’exposition avec le service, sans décision unilatérale."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de nuit",
+        [
+          [
+            "Est-elle fatiguée après ces nuits ?",
+            "Non, elle dit avoir une énergie exceptionnelle et sollicite sans cesse les autres.",
+            0,
+            "Réduction du besoin de sommeil avec énergie conservée."
+          ],
+          [
+            "Son attention fluctue-t-elle ?",
+            "Elle reste orientée lors de nos échanges ; pas de fluctuation évidente observée.",
+            2,
+            "Élément de différenciation, non exclusion formelle du delirium."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Mme B.",
+        [
+          [
+            "Comment vous sentez-vous ?",
+            "Je suis enfin capable de tout faire. J’ai quatre projets et je n’ai pas besoin de dormir.",
+            0,
+            "Élation, augmentation des activités et réduction du besoin de sommeil."
+          ],
+          [
+            "Quelles conséquences pour vous ?",
+            "Je veux engager des dépenses importantes ; je ne vois pas pourquoi ma sœur s’inquiète.",
+            0,
+            "Retentissement et jugement à examiner."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Sa sœur",
+        [
+          [
+            "Avait-elle déjà présenté ce comportement ?",
+            "Je ne lui connais pas d’épisode comparable, mais je n’ai pas vécu avec elle toutes ces années.",
+            2,
+            "Anamnèse négative incomplète ; ne pas exclure un trouble thymique primaire."
+          ],
+          [
+            "Quand avez-vous remarqué le changement ?",
+            "Deux jours après le début du traitement, elle a commencé à appeler toute la nuit.",
+            1,
+            "Temporalité compatible avec une cause iatrogène."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        1
+      ],
+      "101": [
+        1
+      ],
+      "110": [
+        0
+      ],
+      "111": [
+        2
+      ],
+      "120": [
+        0
+      ],
+      "121": [
+        0
+      ],
+      "130": [
+        2
+      ],
+      "131": [
+        1
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Syndrome maniaque lié aux corticoïdes",
+        "Épisode maniaque primaire",
+        "Delirium"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "?",
+            "?",
+            "-"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Entretien thymique",
+      "items": [
+        [
+          "Explorer le besoin de sommeil",
+          "Dort peu sans fatigue.",
+          0
+        ],
+        [
+          "Observer la parole et les projets",
+          "Discours accéléré et grandiosité.",
+          1
+        ],
+        [
+          "Vérifier l’attention",
+          "Attention préservée pendant l’entretien.",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-003",
+    "title": "Derrière le silence",
+    "ward": "Réanimation",
+    "room": "Box 04",
+    "level": 4,
+    "patient": "M. C., 54 ans",
+    "intro": "Après une infection sévère, le patient ne parle presque plus et reste immobile. L’équipe hésite entre fatigue, confusion et un refus de coopérer.",
+    "call": "Identifier les anomalies psychomotrices et cognitives, rechercher une cause médicale ou iatrogène et organiser une prise en charge coordonnée.",
+    "anchors": [
+      "Signes catatoniques",
+      "Composante confusionnelle possible",
+      "Causes et complications à explorer"
+    ],
+    "docs": [
+      [
+        "Observation",
+        "Psychiatre au lit",
+        [
+          [
+            "Maintient spontanément une posture inhabituelle du bras pendant une durée prolongée.",
+            0,
+            "Le maintien postural est un signe catatonique."
+          ],
+          [
+            "Imite spontanément les mouvements de l’examinateur ; mutisme marqué.",
+            0,
+            "Échopraxie et mutisme constituent des signes à documenter."
+          ]
+        ]
+      ],
+      [
+        "Examen moteur",
+        "Réanimateur / psychiatre",
+        [
+          [
+            "Opposition aux consignes sans motif apparent lors de l’examen ; immobilité marquée.",
+            0,
+            "Négativisme possible et immobilité : examen standardisé nécessaire."
+          ],
+          [
+            "Il a reçu un soin de kinésithérapie la veille.",
+            -1,
+            "Élément contextuel, sans valeur diagnostique isolée."
+          ]
+        ]
+      ],
+      [
+        "Transmissions",
+        "IDE",
+        [
+          [
+            "Hier, périodes de désorientation et d’inattention alternant avec des réponses plus adaptées.",
+            1,
+            "Fluctuation cognitive compatible avec un delirium associé."
+          ],
+          [
+            "Épisodes antérieurs d’agitation avec attention très altérée.",
+            1,
+            "La présence d’un delirium ne suffit pas à exclure la catatonie."
+          ]
+        ]
+      ],
+      [
+        "Dossier médical",
+        "Équipe somatique",
+        [
+          [
+            "Infection sévère récente ; exposition à un antagoniste dopaminergique pendant le séjour.",
+            2,
+            "Causes médicales et iatrogènes à explorer ; considérer aussi un SMN selon les signes."
+          ],
+          [
+            "Apports très réduits et immobilité prolongée ; besoin d’oxygène persistant.",
+            2,
+            "Risques nutritionnels, thromboemboliques, respiratoires et liés aux traitements."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Évaluer immédiatement constantes, respiration, signes de malignité et complications ; associer la réanimation.",
+        0,
+        "Fièvre, instabilité autonome ou aggravation nécessitent une prise en charge urgente."
+      ],
+      [
+        "Examiner systématiquement les signes catatoniques et revoir les causes médicales et les antagonistes dopaminergiques.",
+        0,
+        "Examen standardisé et investigations adaptées au contexte."
+      ],
+      [
+        "Discuter un test au lorazépam sous surveillance adaptée et selon le risque respiratoire ; anticiper l’ECT si indiquée.",
+        1,
+        "Traitement et test ne sont pas automatiques ; concertation et surveillance indispensables."
+      ],
+      [
+        "Organiser mesures de soutien, prévention des complications et suivi clinique répété.",
+        1,
+        "Immobilité et réduction des apports nécessitent des soins actifs."
+      ],
+      [
+        "Écarter la catatonie dès lors qu’un delirium est suspecté.",
+        2,
+        "Coexistence documentée en soins critiques."
+      ],
+      [
+        "Augmenter automatiquement les neuroleptiques devant l’immobilité.",
+        2,
+        "Peut aggraver une catatonie et expose au SMN."
+      ]
+    ],
+    "diagnosis": "Syndrome catatonique probable avec possible delirium associé.",
+    "summary": "Plusieurs signes psychomoteurs positifs (maintien postural, échopraxie, mutisme, négativisme) justifient une évaluation standardisée. La fluctuation cognitive peut témoigner d’un delirium concomitant. En réanimation, l’enjeu est de reconnaître les deux syndromes, leurs causes et les risques respiratoires ou liés à l’immobilité, sans retarder la prise en charge.",
+    "pitfall": "Le mutisme n’est pas à lui seul une catatonie. Le test au lorazépam exige une évaluation du rapport bénéfice–risque, notamment respiratoire ; une réponse n’est pas parfaitement spécifique.",
+    "refs": [
+      [
+        "ACLP — Catatonia, 24/06/2025, p. 1–4",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Rogers et al., BAP, 2023",
+        "https://doi.org/10.1177/02698811231158232"
+      ],
+      [
+        "Wilson et al., DeCat, 2017",
+        "https://doi.org/10.1097/CCM.0000000000002642"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Signes psychomoteurs",
+      "Indices cognitifs",
+      "Causes et complications à explorer"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Réanimateur",
+        [
+          [
+            "Quelles causes médicales sont encore en discussion ?",
+            "L’infection récente et les traitements reçus sont réévalués ; une origine neurologique reste à discuter.",
+            2,
+            "Évaluation étiologique parallèle, sans attribution psychiatrique prématurée."
+          ],
+          [
+            "Quels risques immédiats faut-il anticiper ?",
+            "Les apports sont faibles et la respiration reste fragile ; nous surveillons les constantes.",
+            2,
+            "Complications de l’immobilité et risque respiratoire à intégrer."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de réanimation",
+        [
+          [
+            "Comment était-il hier ?",
+            "Il alternait des moments de désorientation et des réponses plus adaptées ; aujourd’hui il reste immobile.",
+            1,
+            "Fluctuation cognitive compatible avec un delirium associé."
+          ],
+          [
+            "Avez-vous noté d’autres comportements moteurs ?",
+            "Il a gardé son bras dans une position inhabituelle, sans raison apparente.",
+            0,
+            "Un maintien postural prolongé est un signe à examiner."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "M. C. · observation au lit",
+        [
+          [
+            "Observer une interaction simple",
+            "Il fixe un point, parle très peu et maintient spontanément une posture inhabituelle.",
+            0,
+            "Observation de signes psychomoteurs ; un examen complet reste nécessaire."
+          ],
+          [
+            "Examiner les réactions motrices",
+            "Il reproduit un mouvement de l’examinateur et présente une opposition sans motif évident aux consignes.",
+            0,
+            "Échopraxie et négativisme possible ; documenter les signes."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Un proche",
+        [
+          [
+            "Quel était son fonctionnement habituel ?",
+            "Il parlait et se déplaçait normalement avant cette maladie.",
+            2,
+            "Rupture récente avec l’état habituel, utile à la recherche étiologique."
+          ],
+          [
+            "Avez-vous connaissance d’un épisode identique ?",
+            "Pas à ma connaissance. Je ne connais pas tous ses traitements.",
+            -1,
+            "Information incomplète, à ne pas surinterpréter."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        2
+      ],
+      "101": [
+        2
+      ],
+      "110": [
+        1
+      ],
+      "111": [
+        0
+      ],
+      "120": [
+        0
+      ],
+      "121": [
+        0
+      ],
+      "130": [
+        0,
+        2
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Catatonie",
+        "Delirium associé",
+        "Dépression avec ralentissement"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "?",
+            "-"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "+",
+            "?",
+            "-"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "?",
+            "+",
+            "-"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Examen psychomoteur orienté",
+      "items": [
+        [
+          "Observer la posture",
+          "Maintien spontané prolongé du bras.",
+          0
+        ],
+        [
+          "Observer l’imitation et le discours",
+          "Échopraxie et mutisme.",
+          1
+        ],
+        [
+          "Rechercher les signes associés",
+          "Opposition aux consignes et immobilité.",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-004",
+    "title": "Le membre immobile",
+    "ward": "Neurologie",
+    "room": "Chambre 31",
+    "level": 3,
+    "patient": "Mme D., 29 ans",
+    "intro": "Elle présente une faiblesse du membre inférieur droit. Une première évaluation neurologique évoque une origine fonctionnelle. Elle craint que personne ne la croie.",
+    "call": "Clarifier les signes positifs observés en neurologie, explorer le retentissement et aider à une explication commune, respectueuse et non stigmatisante.",
+    "anchors": [
+      "Arguments positifs fonctionnels",
+      "Éléments de prudence diagnostique",
+      "Alliance et retentissement"
+    ],
+    "docs": [
+      [
+        "Examen neurologique",
+        "Neurologue",
+        [
+          [
+            "Extension volontaire de hanche droite faible ; force d’extension restaurée lors de la flexion résistée de la hanche gauche (Hoover positif).",
+            0,
+            "Incohérence interne motrice objectivée par un signe positif."
+          ],
+          [
+            "Le déficit moteur varie entre des tâches volontaires et des mouvements automatiques concordants.",
+            0,
+            "Dissociation fonctionnelle à interpréter dans l’ensemble de l’examen."
+          ]
+        ]
+      ],
+      [
+        "Bilan initial",
+        "Dossier médical",
+        [
+          [
+            "Imagerie cérébrale initiale sans lésion explicative ; examen des autres causes en cours selon la clinique.",
+            1,
+            "Une imagerie normale ne suffit pas ; une affection organique associée reste possible."
+          ],
+          [
+            "Début récent ; réévaluation neurologique prévue si signes nouveaux ou atypiques.",
+            1,
+            "Le diagnostic positif ne dispense pas de vigilance."
+          ]
+        ]
+      ],
+      [
+        "Entretien",
+        "Patiente",
+        [
+          [
+            "« Je voudrais remarcher. J’ai peur que vous pensiez que j’invente. »",
+            2,
+            "Reconnaître la réalité du symptôme et ses préoccupations."
+          ],
+          [
+            "Elle redoute de perdre son travail à cause du handicap.",
+            2,
+            "Le retentissement et les objectifs personnels orientent les soins."
+          ]
+        ]
+      ],
+      [
+        "Contexte",
+        "Entourage",
+        [
+          [
+            "Période de tensions familiales récente, sans lien causal établi.",
+            1,
+            "Un stress peut être associé mais n’est ni nécessaire ni suffisant au diagnostic."
+          ],
+          [
+            "Elle pratique habituellement la lecture.",
+            -1,
+            "Préférence non discriminante."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Vérifier avec la neurologie les signes positifs, les diagnostics différentiels et les éventuels signaux d’alarme.",
+        0,
+        "Diagnostic positif et coordination sont essentiels."
+      ],
+      [
+        "Valider les symptômes ; expliquer la différence entre fonctionnement et lésion sans accusation.",
+        0,
+        "Une explication compréhensible favorise l’alliance."
+      ],
+      [
+        "Organiser une réadaptation adaptée et discuter les comorbidités psychiatriques si présentes.",
+        1,
+        "Soins multidisciplinaires individualisés."
+      ],
+      [
+        "Définir avec la patiente des objectifs fonctionnels et un suivi conjoint.",
+        1,
+        "L’objectif est le fonctionnement et la qualité de vie."
+      ],
+      [
+        "Conclure à une simulation sur la seule variabilité de la faiblesse.",
+        2,
+        "Un signe fonctionnel ne prouve pas une production volontaire."
+      ],
+      [
+        "Poser le diagnostic uniquement sur une imagerie normale ou un conflit familial.",
+        2,
+        "Le diagnostic repose sur des signes positifs."
+      ]
+    ],
+    "diagnosis": "Trouble neurologique fonctionnel moteur à retenir sous réserve de l’évaluation neurologique.",
+    "summary": "Le signe de Hoover et la dissociation entre mouvements volontaires et automatiques sont des arguments positifs. Une affection neurologique concomitante demeure possible. L’explication doit reconnaître que les symptômes sont réels et involontaires dans le TNF, sans attribuer automatiquement leur origine à un stress. La prise en charge est coordonnée et centrée sur les objectifs fonctionnels.",
+    "pitfall": "Ne pas assimiler TNF, trouble factice et simulation. Le psychiatre ne remplace pas l’évaluation neurologique.",
+    "refs": [
+      [
+        "Bennett et al., Clinical Medicine, 2021, p. 28–36",
+        "https://doi.org/10.7861/clinmed.2020-0987"
+      ],
+      [
+        "ACLP — Doing a Consult, 24/10/2024, p. 2–4",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Signes moteurs positifs",
+      "Éléments de prudence diagnostique",
+      "Alliance et retentissement"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Neurologue",
+        [
+          [
+            "Quels éléments positifs avez-vous retrouvés ?",
+            "Le signe de Hoover est positif ; nous avons objectivé une discordance interne motrice.",
+            0,
+            "Un signe positif fonde l’hypothèse fonctionnelle."
+          ],
+          [
+            "Le bilan est-il terminé ?",
+            "Nous poursuivons la vigilance neurologique selon les signes nouveaux ; une pathologie associée reste possible.",
+            1,
+            "Un trouble fonctionnel et une affection organique peuvent coexister."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE du service",
+        [
+          [
+            "Qu’est-ce qui rend les soins difficiles ?",
+            "Elle s’inquiète que ses symptômes ne soient pas reconnus.",
+            2,
+            "La qualité de l’explication et de l’alliance importe."
+          ],
+          [
+            "Comment évolue la mobilité ?",
+            "Les performances diffèrent selon les tâches, ce qui doit être interprété avec l’examen neurologique.",
+            0,
+            "Variabilité interne à confronter aux signes positifs."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Mme D.",
+        [
+          [
+            "Qu’aimeriez-vous que nous comprenions ?",
+            "Cette faiblesse est réelle. Je ne choisis pas ce qui arrive à ma jambe.",
+            2,
+            "Valider le vécu et éviter la stigmatisation."
+          ],
+          [
+            "Quel objectif compte pour vous ?",
+            "Je voudrais pouvoir me déplacer et reprendre mon travail.",
+            2,
+            "Objectifs fonctionnels individualisés."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Un proche",
+        [
+          [
+            "Y avait-il des difficultés avant cela ?",
+            "Il y a eu des tensions familiales, mais je ne sais pas si elles sont liées au symptôme.",
+            1,
+            "Un événement stressant ne suffit pas au diagnostic."
+          ],
+          [
+            "Quels soutiens sont disponibles ?",
+            "Nous pouvons l’aider à se rendre à ses séances si elle le souhaite.",
+            2,
+            "Mobilisation des ressources avec accord de la patiente."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        0
+      ],
+      "101": [
+        1
+      ],
+      "110": [
+        2
+      ],
+      "111": [
+        0
+      ],
+      "120": [
+        2
+      ],
+      "121": [
+        2
+      ],
+      "130": [
+        1
+      ],
+      "131": [
+        2
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Trouble neurologique fonctionnel",
+        "Déficit neurologique structurel concomitant",
+        "Réaction émotionnelle à la maladie"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "?",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "?",
+            "?",
+            "+"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Examen neurologique rapporté",
+      "items": [
+        [
+          "Consulter le test de Hoover",
+          "Extension restaurée lors de la tâche controlatérale.",
+          0
+        ],
+        [
+          "Comparer les tâches motrices",
+          "Variabilité volontaire / automatique concordante.",
+          1
+        ],
+        [
+          "Vérifier les investigations",
+          "Bilan neurologique encore en cours.",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-005",
+    "title": "Le refus",
+    "ward": "Oncologie",
+    "room": "Chambre 18",
+    "level": 4,
+    "patient": "Mme E., 62 ans",
+    "intro": "Une patiente refuse une chimiothérapie proposée. L’équipe demande de vérifier « si elle est capable de décider ». Il n’y a pas d’urgence vitale immédiate documentée.",
+    "call": "Préciser la décision, les options et leurs conséquences avec l’oncologue, puis évaluer les capacités pour cette décision à ce moment précis.",
+    "anchors": [
+      "Compréhension et appréciation",
+      "Choix et raisonnement",
+      "Contexte et limites de l’évaluation"
+    ],
+    "docs": [
+      [
+        "Entretien — informations",
+        "Patiente",
+        [
+          [
+            "Elle reformule correctement le diagnostic, le but du traitement et ses principaux bénéfices et risques.",
+            0,
+            "Compréhension des informations pertinentes."
+          ],
+          [
+            "Elle reconnaît que refuser le traitement peut réduire ses chances de contrôle de la maladie.",
+            0,
+            "Appréciation des conséquences pour elle-même."
+          ]
+        ]
+      ],
+      [
+        "Entretien — préférences",
+        "Patiente",
+        [
+          [
+            "Elle compare les options : souhaite privilégier la qualité de vie et limiter les hospitalisations.",
+            1,
+            "Raisonnement en cohérence avec ses valeurs."
+          ],
+          [
+            "Elle exprime clairement le même choix après discussion, tout en acceptant de reparler des alternatives.",
+            1,
+            "Expression d’un choix ; possibilité de révision sans que cela invalide la capacité."
+          ]
+        ]
+      ],
+      [
+        "Dossier",
+        "Oncologue",
+        [
+          [
+            "Les alternatives thérapeutiques et leurs limites lui ont été expliquées ; décision non urgente à ce stade.",
+            2,
+            "Clarifier décision et temporalité, obtenir les informations nécessaires."
+          ],
+          [
+            "Elle a un antécédent de dépression traité, sans symptôme dépressif majeur évident lors de cette rencontre.",
+            2,
+            "Un antécédent psychiatrique ne détermine pas à lui seul la capacité."
+          ]
+        ]
+      ],
+      [
+        "Transmission",
+        "Équipe / proche",
+        [
+          [
+            "Son fils souhaite qu’elle accepte le traitement.",
+            2,
+            "Désaccord familial non équivalent à incapacité ; respecter confidentialité et préférences."
+          ],
+          [
+            "Elle préfère le thé au café.",
+            -1,
+            "Élément sans lien avec la décision."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Documenter les quatre capacités pour cette décision et préciser les limites de l’évaluation.",
+        0,
+        "Choix, compréhension, appréciation et raisonnement."
+      ],
+      [
+        "Transmettre à l’oncologue une appréciation argumentée, centrée sur la décision et non sur l’accord avec le médecin.",
+        0,
+        "Un refus peut être autonome."
+      ],
+      [
+        "Faciliter une nouvelle discussion sur les alternatives et soutenir la patiente selon ses besoins.",
+        1,
+        "Respect des préférences et décision partagée."
+      ],
+      [
+        "Prévoir une réévaluation si état mental, informations ou décision changent.",
+        1,
+        "La capacité est spécifique à la décision et au moment."
+      ],
+      [
+        "Déclarer une incapacité uniquement parce que la patiente refuse.",
+        2,
+        "Le désaccord ne prouve pas l’incapacité."
+      ],
+      [
+        "Autoriser automatiquement un traitement sous contrainte sur la demande familiale.",
+        2,
+        "Une telle décision nécessite cadre légal, éthique et clinique approprié."
+      ]
+    ],
+    "diagnosis": "Les éléments recueillis soutiennent une capacité décisionnelle préservée pour ce choix.",
+    "summary": "La patiente démontre la compréhension, l’appréciation personnelle des conséquences, un raisonnement et l’expression d’un choix. Une décision différente de celle du médecin ne signifie pas incapacité. La conclusion concerne uniquement cette décision, au moment de l’évaluation ; le cadre juridique applicable reste à vérifier.",
+    "pitfall": "Ne jamais transformer l’évaluation de capacité en instrument d’obtention de l’obéissance. Les procédures américaines de représentation et de contrainte ne sont pas transposées ici.",
+    "refs": [
+      [
+        "ACLP — Decisional Capacity, 12/11/2026, p. 1–4",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Appelbaum, NEJM, 2007",
+        "https://doi.org/10.1056/NEJMcp074045"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Compréhension et appréciation",
+      "Choix et raisonnement",
+      "Contexte et limites de l’évaluation"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Oncologue",
+        [
+          [
+            "Quelle décision précise est en jeu ?",
+            "Il s’agit de la chimiothérapie proposée à ce stade ; nous avons expliqué les alternatives.",
+            2,
+            "Capacité spécifique à la décision et à l’information disponible."
+          ],
+          [
+            "Y a-t-il une urgence immédiate ?",
+            "Pas d’urgence vitale immédiate documentée ; nous pouvons reprendre la discussion.",
+            2,
+            "La temporalité guide les modalités de concertation."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE du service",
+        [
+          [
+            "Son choix varie-t-il ?",
+            "Elle répète le même choix depuis plusieurs échanges et demande à connaître les alternatives.",
+            1,
+            "Expression d’un choix cohérent, sans exiger une préférence immuable."
+          ],
+          [
+            "Un obstacle à la communication ?",
+            "Elle entend bien, mais préfère discuter en privé.",
+            2,
+            "Créer des conditions favorables à l’évaluation."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Mme E.",
+        [
+          [
+            "Que comprenez-vous du traitement ?",
+            "Il pourrait ralentir ma maladie, mais entraîne des effets indésirables et des visites régulières.",
+            0,
+            "Compréhension des informations pertinentes."
+          ],
+          [
+            "Pourquoi cette décision ?",
+            "Je sais que ma maladie peut progresser sans lui ; je préfère privilégier ma qualité de vie.",
+            1,
+            "Appréciation personnelle et raisonnement selon les valeurs ; ces deux dimensions peuvent être reliées."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Son fils · avec son accord",
+        [
+          [
+            "Qu’est-ce qui vous préoccupe ?",
+            "Je voudrais qu’elle accepte le traitement, j’ai peur de la perdre.",
+            2,
+            "Préférence du proche distincte de celle du patient."
+          ],
+          [
+            "Que souhaite-t-elle habituellement ?",
+            "Elle accorde beaucoup d’importance à son autonomie.",
+            1,
+            "Les valeurs personnelles éclairent le raisonnement, sans décider à sa place."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        2
+      ],
+      "101": [
+        2
+      ],
+      "110": [
+        1
+      ],
+      "111": [
+        2
+      ],
+      "120": [
+        0
+      ],
+      "121": [
+        0,
+        1
+      ],
+      "130": [
+        2
+      ],
+      "131": [
+        1
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Capacité préservée pour ce choix",
+        "Altération décisionnelle",
+        "Désaccord de valeurs"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "-",
+            "+"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "?",
+            "?",
+            "+"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Capacité décisionnelle",
+      "items": [
+        [
+          "Compréhension et appréciation",
+          "Reformule les risques et leur portée personnelle.",
+          0
+        ],
+        [
+          "Explorer le raisonnement",
+          "Privilégie la qualité de vie.",
+          2
+        ],
+        [
+          "Vérifier l’expression du choix",
+          "Choix stable et clairement exprimé.",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-006",
+    "title": "À quoi bon ?",
+    "ward": "Soins palliatifs",
+    "room": "Chambre 07",
+    "level": 3,
+    "patient": "M. F., 58 ans",
+    "intro": "Atteint d’un cancer évolutif, il dit ne plus se sentir utile. L’équipe demande un avis pour « dépression ». Il s’inquiète de son avenir et de sa famille.",
+    "call": "Explorer la souffrance, le plaisir, la cognition, les symptômes physiques et le risque suicidaire ; proposer une approche centrée sur ses besoins.",
+    "anchors": [
+      "Démoralisation évoquée",
+      "Dépression et risque à explorer",
+      "Facteurs somatiques et ressources"
+    ],
+    "docs": [
+      [
+        "Entretien",
+        "Patient",
+        [
+          [
+            "« Je ne sais plus comment faire face. Je ne peux plus tenir mon rôle dans ma famille. »",
+            0,
+            "Sentiment d’impuissance et perte de sens."
+          ],
+          [
+            "Il apprécie encore les visites de ses enfants et sourit en évoquant des souvenirs.",
+            0,
+            "Réactivité et plaisir préservés : orientation possible, non exclusion de dépression."
+          ]
+        ]
+      ],
+      [
+        "Entretien complémentaire",
+        "Psychiatre",
+        [
+          [
+            "« Parfois je me demande à quoi bon continuer. » Pas d’évaluation suicidaire approfondie réalisée.",
+            1,
+            "Le souhait de mort doit être exploré sans présumer intention ni absence de risque."
+          ],
+          [
+            "Sommeil perturbé et fatigue ; humeur et anhédonie longitudinales restent à préciser.",
+            1,
+            "Chevauchement avec la maladie somatique : évaluation complète nécessaire."
+          ]
+        ]
+      ],
+      [
+        "Dossier de soins",
+        "Équipe palliative",
+        [
+          [
+            "Douleurs insuffisamment soulagées et limitation fonctionnelle importante.",
+            2,
+            "La charge symptomatique peut entretenir la détresse."
+          ],
+          [
+            "Attention et orientation préservées durant cet entretien.",
+            1,
+            "Delirium moins évocateur actuellement, mais à réévaluer en cas de changement."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Avec accord du patient",
+        [
+          [
+            "Le patient souhaite transmettre ses souvenirs à ses enfants.",
+            2,
+            "Ressource et objectif significatif pour une intervention de soutien."
+          ],
+          [
+            "Il porte habituellement une montre.",
+            -1,
+            "Détail sans valeur discriminante."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Explorer directement le risque suicidaire, les souhaits de mort et les besoins de sécurité.",
+        0,
+        "La détresse existentielle ne dispense pas d’une évaluation de sécurité."
+      ],
+      [
+        "Évaluer et faire réévaluer les douleurs et autres symptômes avec l’équipe palliative.",
+        0,
+        "Traiter les facteurs somatiques de souffrance."
+      ],
+      [
+        "Proposer écoute, soutien centré sur le sens, objectifs choisis et mobilisation des ressources souhaitées.",
+        1,
+        "Approche adaptée à la démoralisation."
+      ],
+      [
+        "Compléter l’évaluation dépressive, cognitive et le suivi ; traiter une comorbidité si indiquée.",
+        1,
+        "Démoralisation et dépression peuvent coexister."
+      ],
+      [
+        "Assimiler tout désespoir à un épisode dépressif caractérisé.",
+        2,
+        "Le diagnostic exige une analyse syndromique."
+      ],
+      [
+        "Considérer le souhait de mort comme banal et ne pas l’explorer.",
+        2,
+        "Risque de manquer une souffrance ou un danger important."
+      ]
+    ],
+    "diagnosis": "Démoralisation probable ; dépression comorbide et risque suicidaire à évaluer.",
+    "summary": "Le sentiment d’incompétence face à la maladie et la perte de sens, avec des moments de plaisir préservés, évoquent une démoralisation. L’évaluation ne doit pas s’arrêter à ce concept : rechercher un épisode dépressif, un delirium éventuel et le risque suicidaire, soulager la charge symptomatique et soutenir les valeurs du patient.",
+    "pitfall": "Ne pas pathologiser automatiquement une réaction à la maladie ; ne pas banaliser pour autant le désespoir ni les idées de mort.",
+    "refs": [
+      [
+        "ACLP — Demoralization, 06/05/2024, p. 1–2",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "ACLP — Depression, 14/02/2025, p. 1–2 ; Death and Dying, 18/07/2023, p. 1–3",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+    "fiction": true,
+    "gameAnchors": [
+      "Vécu et réactivité affective",
+      "Symptômes et risques à explorer",
+      "Facteurs somatiques et ressources"
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin de soins palliatifs",
+        [
+          [
+            "Quel est le contexte de la demande ?",
+            "Le cancer évolue et les douleurs persistent ; il dit avoir perdu son rôle familial.",
+            2,
+            "Charge somatique et perte de rôle à intégrer."
+          ],
+          [
+            "Quel soutien est en place ?",
+            "Nous pouvons revoir les symptômes et coordonner une intervention avec l’équipe.",
+            2,
+            "Le traitement de la souffrance somatique fait partie de la liaison."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE du service",
+        [
+          [
+            "Que remarquez-vous lors des visites ?",
+            "Il sourit et participe aux échanges avec ses enfants.",
+            0,
+            "Réactivité affective préservée ; ne permet pas à elle seule d’exclure une dépression."
+          ],
+          [
+            "Y a-t-il des changements cognitifs ?",
+            "Pas de fluctuation évidente aujourd’hui ; la fatigue est importante.",
+            1,
+            "Le delirium reste à rechercher si l’état change."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "M. F.",
+        [
+          [
+            "Qu’est-ce qui vous paraît le plus difficile ?",
+            "Je ne sais plus comment aider ma famille ; je me sens impuissant.",
+            0,
+            "Perte de sens et sentiment d’incompétence subjective."
+          ],
+          [
+            "Quand vous dites à quoi bon continuer, que voulez-vous dire ?",
+            "Je me sens dépassé. Je voudrais parler de ce qui m’arrive ; je n’ai pas encore expliqué ce que ces pensées signifient pour moi.",
+            1,
+            "Explorer directement les idées de mort, l’intention et la sécurité ; ne pas présumer du risque."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Un proche · avec son accord",
+        [
+          [
+            "Qu’est-ce qui compte encore pour lui ?",
+            "Il aime raconter ses souvenirs à ses enfants.",
+            2,
+            "Ressources et objectifs de sens choisis par le patient."
+          ],
+          [
+            "Comment peut-on vous associer ?",
+            "Nous aimerions être présents s’il le souhaite.",
+            2,
+            "Soutenir l’entourage et respecter les préférences du patient."
+          ]
+        ]
+      ]
+    ],
+    "alternatives": {
+      "100": [
+        2
+      ],
+      "101": [
+        2
+      ],
+      "110": [
+        0
+      ],
+      "111": [
+        1
+      ],
+      "120": [
+        0
+      ],
+      "121": [
+        1
+      ],
+      "130": [
+        2
+      ],
+      "131": [
+        2
+      ]
+    },
+    "differential": {
+      "hypotheses": [
+        "Démoralisation",
+        "Épisode dépressif associé",
+        "Delirium"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 5,
+          "expected": [
+            "?",
+            "?",
+            "-"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Entretien de soutien",
+      "items": [
+        [
+          "Explorer le plaisir",
+          "Plaisir encore présent lors des visites.",
+          1
+        ],
+        [
+          "Explorer le désespoir",
+          "Questionne le sens de continuer ; approfondir le risque.",
+          2
+        ],
+        [
+          "Évaluer la charge symptomatique",
+          "Douleur insuffisamment soulagée.",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-007",
+    "title": "Une ordonnance à risque",
+    "ward": "Cardiologie",
+    "room": "Chambre 17",
+    "level": 3,
+    "patient": "Mme L., 62 ans",
+    "intro": "Hospitalisée pour insuffisance cardiaque. L’équipe sollicite un avis pour insomnie et anxiété ; un ECG a été réalisé.",
+    "call": "Évaluer les symptômes et la sécurité de toute prescription, avec le cardiologue.",
+    "anchors": [
+      "Risque de repolarisation",
+      "Facteurs modifiables",
+      "Limites de l’interprétation"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "ECG : QTc automatisé 515 ms, rythme sinusal, QRS fins.",
+            0,
+            "Un QTc très prolongé mérite confirmation et évaluation rapide."
+          ],
+          [
+            "Aucun épisode de syncope rapporté.",
+            2,
+            "Son absence ne suffit pas à exclure un risque rythmique."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "Palpitations intermittentes, pas de douleur actuelle.",
+            0,
+            "Évaluer les symptômes en lien avec le cardiologue."
+          ],
+          [
+            "Anxiété liée à l’hospitalisation.",
+            2,
+            "Ne pas attribuer les palpitations à l’anxiété sans évaluation."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "Kaliémie 3,0 mmol/L ; magnésémie basse.",
+            1,
+            "Facteurs modifiables de torsades."
+          ],
+          [
+            "Insuffisance cardiaque connue.",
+            1,
+            "Vulnérabilité cardiaque."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Citalopram et ondansétron figurent sur l’ordonnance.",
+            1,
+            "Revoir le cumul de médicaments à risque."
+          ],
+          [
+            "Elle aime lire.",
+            -1,
+            "Non discriminant."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Quel est le motif exact ?",
+            "Nous souhaitons une option sûre, pas seulement un hypnotique.",
+            2,
+            "Clarifier la demande."
+          ],
+          [
+            "ECG antérieur ?",
+            "QTc antérieur à 440 ms ; contrôle en cours.",
+            0,
+            "La variation est pertinente."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Évolution récente ?",
+            "Les diurétiques ont été intensifiés.",
+            1,
+            "Rechercher pertes électrolytiques."
+          ],
+          [
+            "Malaises ?",
+            "Pas de perte de connaissance signalée.",
+            2,
+            "Risque non nul."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Que ressentez-vous ?",
+            "Mon cœur bat par moments très vite.",
+            0,
+            "Ne pas psychologiser prématurément."
+          ],
+          [
+            "Sommeil ?",
+            "Le bruit du service me réveille.",
+            2,
+            "Soutien environnemental possible."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Traitements habituels ?",
+            "Elle prend son antidépresseur régulièrement.",
+            1,
+            "Conciliation nécessaire."
+          ],
+          [
+            "Antécédents familiaux ?",
+            "Je ne connais pas d’antécédent de mort subite.",
+            2,
+            "Information limitée."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Alerter le cardiologue, confirmer le QTc et évaluer les palpitations.",
+        0,
+        "La sécurité cardiaque prime."
+      ],
+      [
+        "Corriger les troubles électrolytiques et revoir les médicaments avec l’équipe.",
+        0,
+        "Réduire les facteurs modifiables."
+      ],
+      [
+        "Proposer un soutien non médicamenteux et réévaluer l’anxiété.",
+        1,
+        "Éviter une escalade non nécessaire."
+      ],
+      [
+        "Organiser un contrôle ECG et une transmission documentée.",
+        1,
+        "Suivi adapté."
+      ],
+      [
+        "Ajouter sans vérification un autre médicament allongeant le QT.",
+        2,
+        "Risque cumulatif."
+      ],
+      [
+        "Attribuer les palpitations à une attaque de panique sans bilan.",
+        2,
+        "Diagnostic prématuré."
+      ]
+    ],
+    "diagnosis": "Allongement du QTc à confirmer, avec facteurs de risque multiples.",
+    "summary": "La sécurité cardiovasculaire et la conciliation priment. L’ECG automatisé doit être interprété selon le rythme, le QRS et la méthode de correction. Le choix psychotrope se discute avec l’équipe.",
+    "pitfall": "Un chiffre automatisé ne remplace pas l’interprétation clinique ; ne pas banaliser les palpitations.",
+    "refs": [
+      [
+        "ACLP — QT Prolongation, PDF fourni, p. 1–3",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Funk et al., QTc Prolongation and Psychotropic Medications, AJP 2020",
+        "https://doi.org/10.1176/appi.ajp.2019.1760501"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Risque de QT prolongé acquis",
+        "Anxiété situationnelle",
+        "QT long congénital"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "?",
+            "?",
+            "?"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Lecture ECG et bilan",
+      "items": [
+        [
+          "Lire le compte rendu ECG",
+          "QTc automatisé 515 ms, QRS fins ; confirmation nécessaire.",
+          0
+        ],
+        [
+          "Consulter les électrolytes",
+          "Kaliémie basse et magnésémie basse.",
+          4
+        ],
+        [
+          "Analyser la prescription",
+          "Citalopram et ondansétron.",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-008",
+    "title": "Une fièvre inexpliquée",
+    "ward": "Réanimation",
+    "room": "Chambre 18",
+    "level": 4,
+    "patient": "M. B., 45 ans",
+    "intro": "Une agitation fébrile apparaît après une modification thérapeutique. L’équipe de réanimation demande un avis sur une éventuelle origine médicamenteuse.",
+    "call": "Participer à l’identification du toxidrome, sans retarder la stabilisation.",
+    "anchors": [
+      "Arguments neuromusculaires",
+      "Expositions et temporalité",
+      "Diagnostic différentiel"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "Clonus inductible aux chevilles et hyperréflexie.",
+            0,
+            "Association évocatrice de toxicité sérotoninergique."
+          ],
+          [
+            "Diaphorèse et agitation.",
+            0,
+            "Signes autonomes et comportementaux compatibles."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "Fièvre à 39 °C et tachycardie.",
+            1,
+            "Gravité somatique ; prise en charge immédiate."
+          ],
+          [
+            "Pas de rigidité diffuse en tuyau de plomb constatée.",
+            2,
+            "Moins évocateur de SMN, sans l’exclure isolément."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "Sertraline habituelle ; linézolide introduit la veille.",
+            1,
+            "Interaction sérotoninergique possible."
+          ],
+          [
+            "Infection traitée ; sepsis toujours à évaluer.",
+            2,
+            "Cause concomitante possible."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Diarrhée récente.",
+            0,
+            "Compatible, peu spécifique isolément."
+          ],
+          [
+            "Groupe sanguin A.",
+            -1,
+            "Sans apport ici."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Chronologie ?",
+            "Les symptômes ont débuté dans les heures suivant la modification.",
+            1,
+            "Temporalité informative."
+          ],
+          [
+            "État actuel ?",
+            "Réanimation et surveillance sont en cours.",
+            1,
+            "Priorité somatique parallèle."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Mouvements ?",
+            "Secousses des jambes constatées lors des soins.",
+            0,
+            "Examiner les phénomènes neuromusculaires."
+          ],
+          [
+            "Transit ?",
+            "Plusieurs selles liquides depuis ce matin.",
+            0,
+            "Argument associé."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Comment vous sentez-vous ?",
+            "Je tremble et j’ai très chaud.",
+            0,
+            "Vécu non spécifique."
+          ],
+          [
+            "Autres symptômes ?",
+            "Je me sens très agité.",
+            2,
+            "Ne suffit pas au diagnostic."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Médicaments antérieurs ?",
+            "Traitement antidépresseur stable depuis des mois.",
+            1,
+            "Chercher une interaction nouvelle."
+          ],
+          [
+            "État habituel ?",
+            "Il n’avait pas ces mouvements avant.",
+            2,
+            "Rupture récente."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Maintenir la prise en charge urgente et signaler le toxidrome suspecté.",
+        0,
+        "Urgence médicale."
+      ],
+      [
+        "Réévaluer immédiatement les agents sérotoninergiques avec la réanimation et la pharmacie.",
+        0,
+        "Arrêter les agents responsables selon l’équipe."
+      ],
+      [
+        "Évaluer diagnostics associés, évolution et complications.",
+        1,
+        "Ne pas négliger le sepsis."
+      ],
+      [
+        "Documenter l’interaction et organiser le suivi.",
+        1,
+        "Prévenir récidive."
+      ],
+      [
+        "Augmenter l’antidépresseur pour traiter l’agitation.",
+        2,
+        "Aggrave le risque."
+      ],
+      [
+        "Attendre un dosage de sérotonine pour alerter.",
+        2,
+        "Diagnostic clinique, ne pas retarder."
+      ]
+    ],
+    "diagnosis": "Toxicité sérotoninergique probable, à évaluer en urgence.",
+    "summary": "Le clonus, l’hyperréflexie, l’instabilité autonome et la chronologie après interaction sont les éléments discriminants. Le syndrome malin et les causes infectieuses restent à discuter.",
+    "pitfall": "L’hyperthermie n’est pas spécifique ; ne pas retarder les soins pour compléter une grille.",
+    "refs": [
+      [
+        "ACLP — Medication Syndromes, PDF fourni, section serotonin syndrome",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Dunkley et al., Hunter Serotonin Toxicity Criteria, QJM 2003",
+        "https://doi.org/10.1093/qjmed/hcg109"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Toxicité sérotoninergique",
+        "Syndrome malin des neuroleptiques",
+        "Sepsis concomitant"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "+",
+            "+"
+          ]
+        },
+        {
+          "id": 5,
+          "expected": [
+            "?",
+            "?",
+            "+"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Examen neuromusculaire",
+      "items": [
+        [
+          "Consulter l’examen des réflexes",
+          "Clonus inductible et hyperréflexie.",
+          0
+        ],
+        [
+          "Consulter les constantes",
+          "Hyperthermie et tachycardie.",
+          2
+        ],
+        [
+          "Vérifier la chronologie médicamenteuse",
+          "Sertraline et linézolide.",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-009",
+    "title": "Le traitement habituel",
+    "ward": "Pneumologie",
+    "room": "Chambre 19",
+    "level": 4,
+    "patient": "M. C., 49 ans",
+    "intro": "Patient traité au long cours pour schizophrénie résistante, hospitalisé pour pneumonie. Il devient somnolent et l’équipe s’interroge sur son traitement.",
+    "call": "Évaluer une toxicité possible et sécuriser le traitement en concertation.",
+    "anchors": [
+      "Signes de toxicité",
+      "Interactions et facteurs",
+      "Limites et continuité"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "Somnolence inhabituelle et hypersalivation accrue.",
+            0,
+            "Compatible avec toxicité clozapine."
+          ],
+          [
+            "Tachycardie et ralentissement du transit.",
+            0,
+            "Rechercher complications et autres causes."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "CRP élevée, pneumonie fébrile.",
+            1,
+            "Inflammation pouvant réduire le métabolisme."
+          ],
+          [
+            "La clozapine est poursuivie à la dose habituelle.",
+            1,
+            "Exposition à réévaluer."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "Arrêt du tabac combustible à l’admission.",
+            1,
+            "Perte de l’induction enzymatique par la fumée, non la nicotine."
+          ],
+          [
+            "Pas de dosage plasmatique récent.",
+            2,
+            "Une toxicité reste possible ; le dosage aide."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Le patient était stable sous clozapine avant le séjour.",
+            2,
+            "Tenir compte du risque de rechute à l’arrêt."
+          ],
+          [
+            "Il possède un téléphone.",
+            -1,
+            "Non discriminant."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Dernière dose ?",
+            "La dernière prise a eu lieu hier soir.",
+            1,
+            "Vérifier les prises et interruptions."
+          ],
+          [
+            "Quelles complications ?",
+            "L’équipe surveille la respiration et le transit.",
+            0,
+            "Risque d’aspiration et hypomotilité digestive."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Évolution ?",
+            "Il est plus somnolent depuis l’admission.",
+            0,
+            "Changement aigu."
+          ],
+          [
+            "Transit ?",
+            "Il n’a pas eu de selles depuis trois jours.",
+            0,
+            "Évaluation digestive nécessaire."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Tabac ?",
+            "Je ne fume plus depuis l’hôpital.",
+            1,
+            "Facteur pharmacocinétique."
+          ],
+          [
+            "Comment allez-vous ?",
+            "Je suis très fatigué.",
+            2,
+            "Non spécifique."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Traitement antérieur ?",
+            "Il était stable avec ce traitement.",
+            2,
+            "Préserver continuité si possible."
+          ],
+          [
+            "Habitudes ?",
+            "Il fumait quotidiennement avant l’hospitalisation.",
+            1,
+            "Préciser exposition à la fumée."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Évaluer immédiatement la stabilité et les signes de toxicité avec l’équipe.",
+        0,
+        "Sécurité respiratoire, digestive et générale."
+      ],
+      [
+        "Réexaminer la clozapine, interactions et dosage avec psychiatre/pharmacien ; adapter selon état clinique.",
+        0,
+        "Risque pharmacocinétique."
+      ],
+      [
+        "Planifier la surveillance clinique et biologique, y compris la numération selon protocole.",
+        1,
+        "Surveillance individualisée."
+      ],
+      [
+        "Vérifier les interruptions et anticiper une reprise adaptée si nécessaire.",
+        1,
+        "Une reprise après interruption peut nécessiter retitration."
+      ],
+      [
+        "Reprendre automatiquement la dose habituelle après une interruption prolongée.",
+        2,
+        "Risque de reprise non sécurisée."
+      ],
+      [
+        "Attribuer tous les symptômes à la schizophrénie.",
+        2,
+        "Masque les complications."
+      ]
+    ],
+    "diagnosis": "Toxicité de la clozapine à suspecter en contexte infectieux et de changement du tabagisme.",
+    "summary": "L’inflammation et l’arrêt de la fumée de tabac peuvent augmenter l’exposition à la clozapine. La prise en charge doit concilier toxicité, continuité du traitement et risque de rechute.",
+    "pitfall": "Ne pas confondre nicotine et fumée de tabac ; ne pas appliquer un schéma de reprise sans protocole local.",
+    "refs": [
+      [
+        "ACLP — Clozapine Consultation, révision 11/2024, p. 1–2 et 4–5",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Correll et al., A Guideline and Checklist for Initiating and Managing Clozapine, CNS Drugs 2022",
+        "https://doi.org/10.1007/s40263-022-00932-2"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Toxicité clozapine",
+        "Delirium infectieux concomitant",
+        "Rechute psychotique"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "?",
+            "?",
+            "-"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Conciliation clozapine",
+      "items": [
+        [
+          "Observer la vigilance",
+          "Somnolence et hypersalivation.",
+          0
+        ],
+        [
+          "Consulter le contexte infectieux",
+          "Pneumonie et CRP élevée.",
+          2
+        ],
+        [
+          "Interroger le tabagisme",
+          "Arrêt du tabac combustible.",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-010",
+    "title": "Après la naissance",
+    "ward": "Maternité",
+    "room": "Chambre 20",
+    "level": 4,
+    "patient": "Mme D., 30 ans",
+    "intro": "Au cinquième jour du post-partum, l’équipe observe une réduction majeure du sommeil, un comportement désorganisé et des propos inhabituels.",
+    "call": "Évaluer en urgence la sécurité de la mère et du nourrisson, en lien avec l’obstétrique.",
+    "anchors": [
+      "Manifestations aiguës",
+      "Facteurs de vulnérabilité",
+      "Alternatives et sécurité"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "Elle dort très peu, ne se dit pas fatiguée et multiplie les projets.",
+            0,
+            "Réduction du besoin de sommeil et activation."
+          ],
+          [
+            "Elle affirme recevoir des messages qui lui sont spécialement destinés.",
+            0,
+            "Possible phénomène psychotique."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "Début brutal après l’accouchement.",
+            1,
+            "Temporalité périnatale importante."
+          ],
+          [
+            "Antécédent d’épisode maniaque documenté.",
+            1,
+            "Vulnérabilité thymique."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "État somatique et causes obstétricales en cours d’évaluation.",
+            2,
+            "Ne pas omettre les causes organiques."
+          ],
+          [
+            "Le nourrisson est auprès d’un adulte responsable.",
+            2,
+            "Maintenir et réévaluer la sécurité."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Elle alterne agitation et désorganisation.",
+            0,
+            "Gravité clinique."
+          ],
+          [
+            "Elle préfère les repas chauds.",
+            -1,
+            "Sans apport discriminant."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Demande ?",
+            "Nous sommes préoccupés par la sécurité et la rupture du comportement.",
+            2,
+            "Objectif partagé."
+          ],
+          [
+            "Bilan obstétrical ?",
+            "Il est en cours, avec surveillance des constantes.",
+            2,
+            "Évaluation somatique parallèle."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Sommeil ?",
+            "Elle n’a quasiment pas dormi malgré les possibilités de repos.",
+            0,
+            "Réduction du sommeil significative."
+          ],
+          [
+            "Évolution ?",
+            "Les propos sont devenus inhabituels très rapidement.",
+            0,
+            "Installation aiguë."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Comment vous sentez-vous ?",
+            "J’ai une mission exceptionnelle, je n’ai pas besoin de repos.",
+            0,
+            "Activation et possible grandiosité."
+          ],
+          [
+            "Que souhaitez-vous ?",
+            "Je veux être avec mon enfant.",
+            2,
+            "Respecter le lien et évaluer la sécurité."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Antécédents ?",
+            "Un épisode maniaque avait nécessité des soins.",
+            1,
+            "Risque de rechute."
+          ],
+          [
+            "Soutien ?",
+            "Nous pouvons rester présents selon les consignes de l’équipe.",
+            2,
+            "Ressource à mobiliser."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Évaluation psychiatrique et somatique urgente ; organiser la sécurité mère-enfant.",
+        0,
+        "Situation potentiellement grave."
+      ],
+      [
+        "Évaluer les risques suicidaires et envers le nourrisson, et discuter un niveau de soins adapté.",
+        0,
+        "Évaluation individualisée."
+      ],
+      [
+        "Coordonner traitement, allaitement et soutien avec obstétrique/pédiatrie.",
+        1,
+        "Décision partagée et spécialisée."
+      ],
+      [
+        "Organiser suivi, sommeil et soutien familial avec consentement.",
+        1,
+        "Continuité."
+      ],
+      [
+        "Rassurer en concluant à un baby blues sans autre évaluation.",
+        2,
+        "Signes de gravité incompatibles avec une banalisation."
+      ],
+      [
+        "Laisser la mère seule responsable du nourrisson sans évaluation du risque.",
+        2,
+        "Sécurité non évaluée."
+      ]
+    ],
+    "diagnosis": "Épisode thymique avec manifestations psychotiques du post-partum à envisager en urgence.",
+    "summary": "L’installation rapide, la réduction du besoin de sommeil, les propos psychotiques et l’antécédent maniaque sont préoccupants. Les causes somatiques doivent être évaluées en parallèle.",
+    "pitfall": "Le baby blues ne suffit pas à expliquer la désorganisation psychotique.",
+    "refs": [
+      [
+        "ACLP — Perinatal Mental Health, révision 04/05/2025, p. 1–2",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "ACOG Clinical Practice Guideline No. 5, 2023",
+        "https://doi.org/10.1097/AOG.0000000000005202"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Épisode thymique avec psychose",
+        "Baby blues",
+        "Delirium / cause somatique"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 1,
+          "expected": [
+            "+",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 3,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "?",
+            "?",
+            "?"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Entretien périnatal",
+      "items": [
+        [
+          "Explorer le sommeil",
+          "Réduction du besoin de sommeil.",
+          0
+        ],
+        [
+          "Explorer le vécu perceptif",
+          "Messages personnels inhabituels.",
+          1
+        ],
+        [
+          "Vérifier la sécurité actuelle",
+          "Nourrisson auprès d’un adulte responsable.",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-011",
+    "title": "Une équipe divisée",
+    "ward": "Chirurgie",
+    "room": "Chambre 21",
+    "level": 3,
+    "patient": "Mme E., 42 ans",
+    "intro": "Après une chirurgie, les demandes répétées et les conflits autour des soins de pansement divisent l’équipe. Un avis est demandé pour « rendre la patiente coopérante ».",
+    "call": "Reformuler la demande et construire un plan individualisé, non punitif.",
+    "anchors": [
+      "Description des comportements",
+      "Facteurs déclenchants",
+      "Alliance et limites"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "Demandes répétées surtout avant les pansements.",
+            0,
+            "Décrire les circonstances sans jugement."
+          ],
+          [
+            "Les conflits surviennent lors des changements d’équipe.",
+            0,
+            "Repérer les variations contextuelles."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "Douleur insuffisamment contrôlée lors des soins.",
+            1,
+            "Facteur somatique à traiter."
+          ],
+          [
+            "Informations contradictoires sur l’horaire des soins.",
+            1,
+            "Facteur organisationnel modifiable."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "La patiente dit avoir peur de ne pas être entendue.",
+            2,
+            "Explorer le vécu et l’autonomie."
+          ],
+          [
+            "Certains soignants évitent la chambre, d’autres promettent des horaires différents.",
+            1,
+            "Réponses d’équipe incohérentes."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Aucun trouble de personnalité établi.",
+            2,
+            "Ne pas poser un diagnostic sur le conflit."
+          ],
+          [
+            "Elle préfère la couleur bleue.",
+            -1,
+            "Non discriminant."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Quel problème concret ?",
+            "Les soins deviennent difficiles à organiser, surtout les pansements.",
+            0,
+            "Définir le comportement observé."
+          ],
+          [
+            "Objectif ?",
+            "Nous avons besoin d’un plan commun, pas d’une sanction.",
+            2,
+            "Clarifier la liaison."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Déclencheur ?",
+            "Les retards non annoncés majorent la tension.",
+            1,
+            "Prévisibilité utile."
+          ],
+          [
+            "Qu’a-t-on essayé ?",
+            "Les réponses diffèrent selon les équipes.",
+            1,
+            "Harmoniser les pratiques."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Que craignez-vous ?",
+            "Le pansement fait mal et je ne sais pas quand il aura lieu.",
+            1,
+            "Douleur et incertitude."
+          ],
+          [
+            "Que vous aiderait-il ?",
+            "Pouvoir choisir entre deux horaires si c’est possible.",
+            2,
+            "Respect de l’autonomie."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Habitudes ?",
+            "Elle a besoin de savoir à quoi s’attendre.",
+            2,
+            "Élément de contexte, non diagnostic."
+          ],
+          [
+            "Soutien ?",
+            "Je peux l’aider à noter ses questions si elle le souhaite.",
+            2,
+            "Ressource avec accord."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Réévaluer douleur et autres causes somatiques/cognitives avec l’équipe.",
+        0,
+        "Identifier les facteurs modifiables."
+      ],
+      [
+        "Co-construire un plan avec la patiente et les équipes, horaires réalistes et messages communs.",
+        0,
+        "Réponse coordonnée."
+      ],
+      [
+        "Prévoir des points réguliers et des critères de réévaluation.",
+        1,
+        "Plan mesurable et révisable."
+      ],
+      [
+        "Soutenir l’équipe et documenter les conduites utiles sans stigmatisation.",
+        1,
+        "Rôle institutionnel."
+      ],
+      [
+        "Étiqueter la patiente comme manipulatrice dans le dossier.",
+        2,
+        "Stigmatisation et conclusion abusive."
+      ],
+      [
+        "Supprimer les soins nécessaires en réponse aux demandes.",
+        2,
+        "Approche punitive inappropriée."
+      ]
+    ],
+    "diagnosis": "Difficultés relationnelles et organisationnelles nécessitant une analyse fonctionnelle.",
+    "summary": "Les comportements doivent être décrits dans leur contexte. Douleur, manque de prévisibilité et réponses divergentes constituent des cibles concrètes. Un plan partagé doit respecter les besoins et l’autonomie.",
+    "pitfall": "Le conflit n’est pas un diagnostic de personnalité.",
+    "refs": [
+      [
+        "ACLP — Behavior Plans, révision 11/2024, p. 1–5",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "Riddle et al., Managing patients with difficult personalities on the acute care unit, J Hosp Med 2016 (complément ; ne justifie pas un diagnostic de personnalité dans ce cas)",
+        "https://doi.org/10.1002/jhm.2643"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Douleur et anxiété",
+        "Organisation des soins",
+        "Trouble de personnalité établi"
+      ],
+      "rows": [
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 3,
+          "expected": [
+            "+",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 5,
+          "expected": [
+            "?",
+            "+",
+            "?"
+          ]
+        },
+        {
+          "id": 6,
+          "expected": [
+            "?",
+            "?",
+            "?"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Analyse fonctionnelle",
+      "items": [
+        [
+          "Explorer les déclencheurs",
+          "Demandes avant le pansement.",
+          0
+        ],
+        [
+          "Évaluer la douleur",
+          "Douleur mal contrôlée.",
+          2
+        ],
+        [
+          "Comparer les réponses soignantes",
+          "Réponses divergentes.",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "LL-012",
+    "title": "Avant la greffe",
+    "ward": "Néphrologie",
+    "room": "Chambre 22",
+    "level": 3,
+    "patient": "M. F., 38 ans",
+    "intro": "En évaluation prétransplantation rénale, le patient a manqué deux consultations. L’équipe demande un avis sur son aptitude à suivre le parcours.",
+    "call": "Identifier les obstacles et les ressources pour optimiser la candidature, sans décider seul de l’inscription.",
+    "anchors": [
+      "Compréhension et parcours",
+      "Obstacles modifiables",
+      "Ressources et limites"
+    ],
+    "gameAnchors": [
+      "Manifestations et arguments",
+      "Facteurs et contexte",
+      "Limites et alliance"
+    ],
+    "docs": [
+      [
+        "Transmissions",
+        "Équipe médicale",
+        [
+          [
+            "Il explique correctement le but de la greffe et le besoin de suivi.",
+            0,
+            "Compréhension à approfondir."
+          ],
+          [
+            "Il a manqué deux rendez-vous.",
+            0,
+            "Explorer les causes, sans inférer une non-adhésion globale."
+          ]
+        ]
+      ],
+      [
+        "Examen clinique",
+        "Observation",
+        [
+          [
+            "Transport irrégulier depuis son domicile.",
+            1,
+            "Obstacle logistique modifiable."
+          ],
+          [
+            "Horaires de travail peu flexibles.",
+            1,
+            "Contrainte sociale à prendre en compte."
+          ]
+        ]
+      ],
+      [
+        "Dossier somatique",
+        "Bilan",
+        [
+          [
+            "Antécédent anxieux stabilisé ; pas de décompensation actuelle évidente.",
+            2,
+            "Évaluer sans exclusion automatique."
+          ],
+          [
+            "Sa sœur peut l’accompagner si elle est prévenue à l’avance.",
+            2,
+            "Ressource potentielle."
+          ]
+        ]
+      ],
+      [
+        "Traitements et contexte",
+        "Anamnèse",
+        [
+          [
+            "Il souhaite un calendrier écrit de suivi.",
+            0,
+            "Favoriser une organisation concrète."
+          ],
+          [
+            "Il aime le football.",
+            -1,
+            "Non discriminant."
+          ]
+        ]
+      ]
+    ],
+    "dialogues": [
+      [
+        "Médecin",
+        "Médecin du service",
+        [
+          [
+            "Quel délai ?",
+            "Le bilan est programmé ; la décision relève de l’équipe de greffe.",
+            2,
+            "Rôle non décisionnaire isolé."
+          ],
+          [
+            "Éducation ?",
+            "Un entretien d’information a eu lieu, à reprendre si nécessaire.",
+            0,
+            "Vérifier compréhension."
+          ]
+        ]
+      ],
+      [
+        "Infirmière",
+        "IDE de garde",
+        [
+          [
+            "Rendez-vous ?",
+            "Il a prévenu pour l’un des deux rendez-vous manqués.",
+            1,
+            "Contextualiser."
+          ],
+          [
+            "Quels besoins ?",
+            "Le service social peut étudier le transport.",
+            2,
+            "Mobiliser les ressources."
+          ]
+        ]
+      ],
+      [
+        "Patient",
+        "Patient(e)",
+        [
+          [
+            "Que savez-vous du suivi ?",
+            "Je devrai prendre mes médicaments et venir régulièrement.",
+            0,
+            "Compréhension à préciser."
+          ],
+          [
+            "Qu’est-ce qui vous gêne ?",
+            "Je ne peux pas toujours quitter mon travail ni trouver de transport.",
+            1,
+            "Barrières concrètes."
+          ]
+        ]
+      ],
+      [
+        "Entourage",
+        "Proche / accompagnant",
+        [
+          [
+            "Soutien ?",
+            "Je peux accompagner mon frère certains jours.",
+            2,
+            "Ressource, à confirmer avec lui."
+          ],
+          [
+            "Organisation ?",
+            "Un planning commun nous aiderait.",
+            2,
+            "Plan réaliste."
+          ]
+        ]
+      ]
+    ],
+    "actions": [
+      [
+        "Évaluer compréhension, attentes, état psychiatrique, consommations et obstacles de manière individualisée.",
+        0,
+        "Évaluation complète et non discriminatoire."
+      ],
+      [
+        "Coordonner un plan de transport, calendrier et éducation avec l’équipe et le patient.",
+        0,
+        "Optimiser la candidature."
+      ],
+      [
+        "Organiser le suivi des vulnérabilités et des ressources identifiées.",
+        1,
+        "Soutenir continuité."
+      ],
+      [
+        "Transmettre une synthèse nuancée à l’équipe de greffe.",
+        1,
+        "Décision collégiale selon règles locales."
+      ],
+      [
+        "Exclure automatiquement en raison de deux rendez-vous manqués.",
+        2,
+        "Jugement non fondé."
+      ],
+      [
+        "Garantir seul l’inscription sur liste.",
+        2,
+        "Dépasse le rôle du consultant."
+      ]
+    ],
+    "diagnosis": "Obstacles psychosociaux modifiables à explorer dans l’évaluation prétransplantation.",
+    "summary": "L’évaluation cherche à renforcer la préparation, l’accès au suivi et les ressources. Un antécédent psychiatrique ou une difficulté de transport ne justifie pas à lui seul une exclusion.",
+    "pitfall": "Ne pas transformer l’avis psychiatrique en sélection automatique.",
+    "refs": [
+      [
+        "ACLP — Transplantation, révision 14/02/2025, p. 1–2",
+        "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+      ],
+      [
+        "KDIGO Clinical Practice Guideline for Candidates for Kidney Transplantation, 2020",
+        "https://doi.org/10.1097/TP.0000000000003136"
+      ]
+    ],
+    "status": "Brouillon assisté par IA — validation indépendante requise",
+    "fiction": true,
+    "alternatives": {},
+    "differential": {
+      "hypotheses": [
+        "Barrières d’accès",
+        "Incompréhension du suivi",
+        "Décompensation psychiatrique"
+      ],
+      "rows": [
+        {
+          "id": 0,
+          "expected": [
+            "?",
+            "-",
+            "?"
+          ]
+        },
+        {
+          "id": 2,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 3,
+          "expected": [
+            "+",
+            "?",
+            "?"
+          ]
+        },
+        {
+          "id": 4,
+          "expected": [
+            "?",
+            "?",
+            "-"
+          ]
+        }
+      ]
+    },
+    "tool": {
+      "title": "Entretien prétransplantation",
+      "items": [
+        [
+          "Explorer la compréhension",
+          "Reformule le but et le suivi.",
+          0
+        ],
+        [
+          "Explorer les obstacles",
+          "Transport irrégulier.",
+          2
+        ],
+        [
+          "Explorer les ressources",
+          "Sœur disponible sous conditions.",
+          5
+        ]
+      ]
+    }
+  }
+]

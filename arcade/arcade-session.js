@@ -32,6 +32,7 @@
   catch(_){leaving=false;lock('La déconnexion n’a pas pu être confirmée. Réessayez.')}
  }
  const api={
+  get client(){return client},
   get user(){return user},
   storageKey(name){if(!user)throw new Error('Session PSYLAB requise.');return 'psylab-arcade-v1:'+user.id+':'+name},
   read(name){try{return JSON.parse(localStorage.getItem(this.storageKey(name))||'null')}catch(_){return null}},
