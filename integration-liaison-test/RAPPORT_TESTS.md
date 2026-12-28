@@ -2,9 +2,11 @@
 
 Liaison Link V5.3 — intégration 0.2.0 — 27 décembre 2026.
 
-**Résultat : code intégré dans le dernier export fourni, vérifications locales
-réussies. Le projet Supabase hébergé de test n’a pas encore été créé/configuré.
-Aucune mise en production ni modification du dépôt distant n’a été effectuée.**
+**État au 28 décembre 2026 : code enregistré sur `liaison-central-test`, projet
+Supabase gratuit distinct créé, migrations installées et configuration publique
+de test raccordée. Les tests locaux passent. Le parcours connecté hébergé reste
+à vérifier avec un véritable compte de test. Aucune fusion dans `main` ni
+intervention sur la base de production.**
 
 ## Ce qui est livré
 
@@ -23,7 +25,7 @@ fichiers existants adaptés sont les suivants :
 
 | Fichier | Modification |
 | --- | --- |
-| `psylab-config.js` | Configuration explicite de test, URL et clé volontairement vides |
+| `psylab-config.js` | Configuration du projet de test distinct, avec sa clé publique publishable |
 | `profile.html` | Chargement d’une carte Liaison additive ; script de profil d’origine conservé |
 | `arcade/index.html` | Entrée de la banque et raccordement au résumé personnel |
 | `arcade/arcade-session.js` | Exposition du client Supabase déjà authentifié au module |
@@ -143,15 +145,15 @@ comme une correction du service Supabase.
 
 | Vérification | État |
 | --- | --- |
-| Projet Supabase distant distinct, schéma et configuration publique | À installer |
+| Projet Supabase distant distinct, schéma et configuration publique | Installés le 28 décembre 2026 |
 | Inscription réelle, confirmation e-mail, session et rafraîchissement de jeton | À tester sur ce projet |
-| Accès REST/RPC réellement exposés par Supabase et redirections de connexion | À vérifier après installation |
+| Accès REST/RPC réellement exposés par Supabase et redirections de connexion | Refus anonymes HTTP 401 observés ; redirection exacte configurée ; parcours authentifié à tester |
 | Reprise sur deux appareils physiques et coupures réelles du serveur | À tester |
 | Schéma, RPC et Storage des autres modules dans la base de test | Non fournis par l’export frontend ; à reprendre du backend d’origine pour les tester en ligne |
 | Exécution intégrale de toutes les missions et des deux scénarios R1 | Non répétée pendant cette intégration |
 | Accessibilité complète, charge et retours de résidents en situation | À organiser |
 | Validation scientifique et calibration pédagogique | Non effectuées par cette livraison |
-| Correspondance avec le dernier commit distant GitHub | Non confirmée ; base identifiée par l’empreinte du ZIP fourni |
+| Correspondance avec le dernier commit distant GitHub | Base `402ca4e…` et copie intégrée `bcf0473…` vérifiées ; raccordement de test ensuite enregistré |
 
 La connexion protège les interfaces et les règles SQL protègent les données
 centrales. Le corpus pédagogique d’origine reste embarqué dans des fichiers
@@ -198,3 +200,50 @@ chaque cas. La correction concerne les scripts de vérification ; les fichiers
 de l’application et le corpus clinique V5.3 restent identiques. Le ZIP a été
 mis à jour pour inclure le résolveur de chemins. La base Supabase hébergée de
 test reste à configurer.
+
+## Installation Supabase hébergée du 28 décembre 2026
+
+Après connexion du connecteur Supabase par l’utilisatrice et confirmation de
+son organisation, le projet **PSYLAB — Test** a été créé dans `teampsydz's Org`,
+avec un coût de création annoncé à **0 par mois** et un plan Free. Référence :
+`iaafqfoxssgyxsxidnjk`, région `eu-west-1`, statut vérifié `ACTIVE_HEALTHY`.
+Le projet de production `wvtwnnxgdvvikfbgmmfk` n’a reçu aucune écriture.
+
+La base publique vide a été inspectée avant l’installation des migrations
+`psylab_test_identity` et `liaison_link_test_v02`. Une requête de contrôle a
+confirmé le marqueur `test`, la version `0.2.0`, les neuf tables publiques
+protégées par RLS, aucun droit d’exécution anonyme sur les RPC du module et
+aucun droit direct INSERT/DELETE du rôle `authenticated` sur ces tables.
+La banque, les progressions et les comptes sont encore vides à ce stade.
+Aucune validation scientifique ni attribution de rôle n’a été simulée dans
+ce projet hébergé. Le premier administrateur attend un véritable compte.
+
+Trois appels HTTP ont été effectués avec la clé publique de test : paramètres
+Auth accessibles (200), lecture anonyme des missions refusée (401), exécution
+anonyme des capacités refusée (401). La confirmation e-mail est active et les
+connexions anonymes sont désactivées. Ces appels ne prouvent pas encore une
+inscription ni une synchronisation sous une session réelle.
+
+Les réglages de retour de connexion du seul projet de test ont été enregistrés
+dans le tableau de bord Supabase : site
+`https://liaison-central-test.psylab.pages.dev` et URL autorisée exacte
+`https://liaison-central-test.psylab.pages.dev/index.html`. Aucun joker n’a
+été ajouté. La configuration du frontend utilise seulement sa clé
+`sb_publishable_…`, prévue pour le navigateur.
+
+Les conseillers Supabase signalent six avertissements concernant les RPC
+SECURITY DEFINER accessibles aux utilisateurs connectés. Cet accès est
+intentionnel : leurs corps vérifient la session et les rôles, leur search_path
+est vide et l’exécution anonyme est révoquée ; les écritures directes sont
+interdites. L’avertissement n’est pas présenté comme supprimé. Voir
+[le contrôle officiel](https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable).
+Les informations de performance portent sur cinq clés étrangères sans index
+dédié et trois index encore inutilisés dans la base vide ; aucun test de
+charge n’a été réalisé.
+
+Les 86 contrôles fonctionnels et les 189 assertions de structure ont été
+relancés avec la configuration de test renseignée. L’assertion de configuration
+accepte désormais le modèle vide ou un projet Supabase distinct avec une clé
+publique ; elle continue de refuser le projet de production connu et une clé
+secrète. Le fichier `verification-supabase-test.json` distingue ces contrôles
+hébergés du cycle navigateur local historique.

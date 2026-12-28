@@ -2,7 +2,7 @@
 
 Les fichiers de l’application sont intégrés à la racine du dépôt et dans `arcade/`. Ce dossier rassemble les migrations, la documentation et les vérifications.
 
-La branche `liaison-central-test` est destinée aux essais. Aucun déploiement de production ni fusion dans `main` n’est inclus. La base Supabase de test reste à configurer.
+La branche `liaison-central-test` est destinée aux essais. Aucun déploiement de production ni fusion dans `main` n’est inclus. Le projet Supabase gratuit distinct `iaafqfoxssgyxsxidnjk` est configuré ; le premier compte et le cycle authentifié hébergé restent à vérifier. Voir `verification-supabase-test.json`.
 
 ## Vérifications reproductibles
 

@@ -2,9 +2,16 @@
 
 Version d’intégration 0.2.0 — 27 décembre 2026.
 
-Le code a été intégré dans le dernier export PSYLAB fourni. Cette livraison
-n’a été envoyée ni sur GitHub ni sur Cloudflare et n’a exécuté aucun SQL sur
-votre base réelle. Le projet Supabase distant de test reste à créer.
+Mise à jour du 28 décembre 2026 : la branche GitHub `liaison-central-test`
+et son aperçu https://liaison-central-test.psylab.pages.dev/ existent. Le projet
+Supabase distinct **PSYLAB — Test** (`iaafqfoxssgyxsxidnjk`) est créé sur le plan
+Free, ses migrations `000` et `001` sont installées et la clé publique est
+renseignée. Les retours de connexion visent uniquement cet aperçu.
+
+**Pour cette installation existante, ne pas relancer les migrations : commencer
+à l’étape 5, avec la création de comptes de test.** Le premier administrateur
+n’est pas encore attribué. Les étapes 1 à 4 ci-dessous servent à reproduire
+l’installation sur un nouveau projet séparé. La production reste intacte.
 
 ## 1. Préparer les deux espaces de test
 
@@ -117,8 +124,8 @@ de sortie `.`. Cette livraison n’ajoute pas de compilation frontend. Conserver
 une configuration cohérente avec l’endroit où `index.html` a été copié.
 
 Cloudflare peut fournir une adresse avec un identifiant de déploiement ou un
-alias de branche. Relever cette adresse effective ; aucun lien de test distant
-n’a été créé pendant cette livraison.
+alias de branche. Relever cette adresse effective ; l’alias vérifié pour cette installation est
+`https://liaison-central-test.psylab.pages.dev/`.
 
 Dans **Authentication / URL Configuration** du projet Supabase de test,
 renseigner l’URL du site de test et autoriser l’URL de retour utilisée par

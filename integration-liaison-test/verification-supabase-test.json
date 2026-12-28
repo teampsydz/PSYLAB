@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Etc/GMT-1",
+  "project_id": "iaafqfoxssgyxsxidnjk",
+  "project_name": "PSYLAB — Test",
+  "organization_id": "dnrszhrcqbqsnretoblr",
+  "plan": "free",
+  "quoted_monthly_project_cost": 0,
+  "region": "eu-west-1",
+  "status_checked": "ACTIVE_HEALTHY",
+  "preview_origin": "https://liaison-central-test.psylab.pages.dev",
+  "auth_redirect_urls": [
+    "https://liaison-central-test.psylab.pages.dev/index.html"
+  ],
+  "migrations_applied": [
+    "psylab_test_identity",
+    "liaison_link_test_v02"
+  ],
+  "public_tables_with_rls": 9,
+  "anonymous_module_rpc_grants": 0,
+  "authenticated_insert_delete_table_grants": 0,
+  "database_users_at_check": 0,
+  "central_missions_at_check": 0,
+  "personal_progress_rows_at_check": 0,
+  "http_checks": [
+    {
+      "path": "/auth/v1/settings",
+      "status": 200,
+      "email_confirmation_enabled": true,
+      "anonymous_signins_enabled": false
+    },
+    {
+      "path": "/rest/v1/psylab_ll_missions?select=id",
+      "status": 401
+    },
+    {
+      "path": "/rest/v1/rpc/psylab_ll_capabilities",
+      "status": 401
+    }
+  ],
+  "security_advisor_warnings": {
+    "authenticated_security_definer_function_executable": 6,
+    "explanation": "Intentional authenticated RPC write boundary; session and role guards; anonymous EXECUTE revoked. Warning remains."
+  },
+  "performance_advisor_information": {
+    "unindexed_foreign_keys": 5,
+    "unused_index": 3
+  },
+  "authenticated_hosted_browser_cycle_completed": false,
+  "first_administrator_bootstrapped": false,
+  "clinical_validation_performed": false,
+  "production_writes": false,
+  "main_merged": false,
+  "assistance": "ChatGPT/Codex, OpenAI"
+}
