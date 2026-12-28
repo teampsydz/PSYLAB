@@ -175,3 +175,26 @@ de PGlite est disponible à https://pglite.dev/docs/api ; les sources officielle
 Supabase et Cloudflare utilisées pour l’installation sont indiquées dans le
 guide. Les preuves propres à cette livraison sont les sources, le manifeste
 et les résultats de tests joints.
+
+## Mise à jour technique du 28 décembre 2026
+
+L’intégration a été enregistrée sur la branche GitHub `liaison-central-test`.
+La copie du commit `64d287f65328c9b24352c34b43267787029d430f` a été téléchargée
+et comparée au pack : les 181 fichiers de l’application correspondent et les
+164 fichiers d’origine hors périmètre sont conservés. Le commit de base observé
+est `402ca4ed7146d8c41cabafdd45ece50b9e3335f6`. Cette vérification lève
+l’incertitude documentaire initiale sur la correspondance avec le dépôt à cet
+instant. Aucun changement n’a été fusionné dans `main`.
+
+Un défaut de portabilité a été repéré en relançant les tests depuis le dépôt :
+la suite de synchronisation cherchait son script dans le dossier de préparation
+`overlay/`, absent de la livraison. Les chemins des tests utilisent désormais
+un résolveur commun, compatible avec le dossier `site/` de l’archive et avec
+la disposition du dépôt intégré.
+
+Les cinq suites ont ensuite été exécutées avec succès depuis ces deux
+dispositions : 86 contrôles fonctionnels et 189 assertions de structure dans
+chaque cas. La correction concerne les scripts de vérification ; les fichiers
+de l’application et le corpus clinique V5.3 restent identiques. Le ZIP a été
+mis à jour pour inclure le résolveur de chemins. La base Supabase hébergée de
+test reste à configurer.

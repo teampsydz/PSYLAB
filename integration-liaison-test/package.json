@@ -1,0 +1,12 @@
+{
+  "name": "psylab-liaison-integration-test",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/static.test.mjs && node tests/api.test.mjs && node tests/sync.test.mjs && node tests/identity.test.mjs && node tests/database.test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  }
+}

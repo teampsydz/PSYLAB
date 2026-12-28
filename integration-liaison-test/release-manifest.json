@@ -8,7 +8,7 @@
   "site_files": 181,
   "sha256_files": {
     "INSTALLATION_TEST.md": "513ef4df1a4074f1a9ad04518aedca6be0a5c09c4042cf2294d6ef83079ad5dc",
-    "RAPPORT_TESTS.md": "72cbb2f650c58f4322f72db5a9f11cd041d1ffd7e56e779634e0dd2a7935a3da",
+    "RAPPORT_TESTS.md": "3927ca333bc38da2f6be709cae746ec04b5f23ad3ae1f6a2677f9747321a2289",
     "README.md": "5e43237d6c58725d1b192fe7a37a0c0c58465cc8736e8c17b4082279c7c61878",
     "docs/ARCHITECTURE.md": "9e91a732833aec2d1cf9f3e7dfd3e764409549a722c5080e9c333f93bd2544d0",
     "docs/TRACABILITE_IA.md": "27c0c4ba331b936ab5b6e7d6cab1d95ba85fb0814919307bd778b9f77d233575",
@@ -202,16 +202,17 @@
     "site/v60-ui.js": "afcf33718f261bcb28a681b35bf6ae2702474ded0c41e697593778a2d75eee97",
     "source-manifest.json": "672b572fb49af36a8624794bf5becd7119a47e3025d9c91452e5f73ee88dbe2e",
     "tests/api-results.json": "458e86d4df257eac1d2b7942dd362ebce19385fc5c4c93db8c2f50b660880429",
-    "tests/api.test.mjs": "4c971d44c82ad926af66d36420d49d619b01c43f52243d33aba258d59519b8f6",
+    "tests/api.test.mjs": "71e6294591c2ba2015025ad5e8f6336e177ef8496b2d2e38f6f7544006142e86",
     "tests/browser-observations.json": "afe4f508f06cbdf8d1438fb5b910c0f33878a3f3a7ded1091deb67e40263f022",
     "tests/database-results.json": "fb59efe271102ae47e4efe647203ba95249358ced91a80083a18a8b97cf36ed2",
-    "tests/database.test.mjs": "6b93775cb23237cf583c3ad84b7f2ed5496a0f691993f71e71d9825389ce7620",
+    "tests/database.test.mjs": "3d0645300cf29a612abc510ee4df4a659d1fd7fa6ebc001861402da11801855a",
     "tests/identity-results.json": "d272120656cce4bcb03aacec6bda9850f2a6fecfacb941d8e06af9e5ae636856",
     "tests/identity.test.mjs": "bbd16f91821611fbcbfc505f39d97df9b18a0b9215e77e772f5796c9461d12f6",
+    "tests/paths.mjs": "14fe8c92d07e80060a1e50c31f0bb638a01397d3fabb4d0575d714f04995f812",
     "tests/reference-mission.json": "66a5d44c404d23a34a3fdc0b344f1c4dfeb6726854d4acda2587569c234e6c2f",
     "tests/static-results.json": "76c049e25cf6ee2794bf07e3c69c7024d3fddbff15e2ae59cd4d3d839517b2ba",
-    "tests/static.test.mjs": "6387262f78984b73dcf2f5a3707481da88c7301c84a0db34695f8ad87d1dc52f",
+    "tests/static.test.mjs": "71e3f0978eee3b06b12f571c751db061f530bd4cfe4deea78f90866e0d0890ed",
     "tests/sync-results.json": "44f53b50b51353525089a255f3a0a4e5cddb5a59dc2387c058bdb329a1e0e7fa",
-    "tests/sync.test.mjs": "b95e5245549d117d10fbea39c1124d6543fd2cb5f3a7b966c5accbc6d280d884"
+    "tests/sync.test.mjs": "c4e3295584d6c0d9e01597d0ece7f70dae484c0b2305f1dde5865bae59a498e4"
   }
 }
