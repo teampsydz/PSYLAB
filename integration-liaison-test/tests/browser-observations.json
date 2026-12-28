@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-27",
+  "method": "Manipulations via le navigateur fourni, puis lecture des états affichés ; ce fichier est un relevé de vérification, pas une suite automatisée de navigateur.",
+  "environment": "Copie locale de PSYLAB, authentification et profils fictifs, requêtes du module exécutées sur PostgreSQL WASM/PGlite avec ses fonctions et politiques SQL.",
+  "hosted_supabase_tested": false,
+  "real_scientific_validation_performed": false,
+  "observations": [
+    {
+      "id": "B01",
+      "result": "observé",
+      "check": "L’entrée Arcade redirige vers l’accueil lorsqu’aucune session de test n’est sélectionnée ; une identité fictive permet ensuite de rejoindre le module."
+    },
+    {
+      "id": "B02",
+      "result": "observé",
+      "check": "La banque affiche les outils de rédaction au compte habilité et présente seulement le catalogue publié au compte résident."
+    },
+    {
+      "id": "B03",
+      "result": "observé",
+      "check": "Une mission de référence adaptée dans l’atelier d’origine est partagée comme brouillon central ; son titre, ses objectifs, son assistance IA et sa contribution déclarée apparaissent après navigation vers la banque."
+    },
+    {
+      "id": "B04",
+      "result": "observé",
+      "check": "Un compte de relecture distinct demande des corrections sur la première révision ; l’auteur la recharge dans l’atelier et crée une deuxième révision, avec nouvelle déclaration IA."
+    },
+    {
+      "id": "B05",
+      "result": "observé",
+      "check": "Une déclaration explicitement fictive de validation technique est enregistrée par le compte de relecture, puis un compte de publication distinct publie la deuxième révision. Aucune validation clinique réelle n’est effectuée."
+    },
+    {
+      "id": "B06",
+      "result": "observé",
+      "check": "Le résident ouvre la mission publiée dans le moteur avancé, depuis la demande d’avis jusqu’à l’investigation et aux pièces du dossier."
+    },
+    {
+      "id": "B07",
+      "result": "observé",
+      "check": "Les trois scènes d’observation du compagnonnage et une première activité d’arbitrage R1 sont parcourues ; la correction argumentée du superviseur s’affiche après les choix."
+    },
+    {
+      "id": "B08",
+      "result": "observé",
+      "check": "Le statut passe de sauvegarde en attente à progression synchronisée ; après navigation par le profil puis réouverture du jeu, les trois scènes observées sont encore indiquées 3/3."
+    },
+    {
+      "id": "B09",
+      "result": "observé",
+      "check": "Un autre résident fictif affiche 0/3 scènes ; revenir au premier compte restitue son indicateur 3/3."
+    },
+    {
+      "id": "B10",
+      "result": "observé",
+      "check": "Le profil d’origine conserve ses champs, ses préférences et ses contrôles ; une carte additive Liaison Link affiche la provenance de la sauvegarde, le nombre de parcours R1 achevés et les droits séparés. Les parcours complets n’ont pas été achevés dans cet essai."
+    },
+    {
+      "id": "B11",
+      "result": "observé",
+      "check": "Dans une fenêtre de contrôle mobile de 390 × 844, la banque présente une largeur de contenu de 375 px et une largeur défilable identique ; aucun débordement horizontal constaté."
+    },
+    {
+      "id": "B12",
+      "result": "observé",
+      "check": "Dans le même contrôle mobile, le lecteur mesure 390 px de large sans débordement ; le document du jeu mesure 375 px avec une largeur défilable identique. L’accueil immersif et ses boutons restent visibles."
+    },
+    {
+      "id": "B13",
+      "result": "observé après ajustement",
+      "check": "Le dossier présenté au résident dans la banque ne montre plus les corrections. Le compte de rédaction conserve l’accès au contenu détaillé et à l’historique des relectures et publications."
+    },
+    {
+      "id": "B14",
+      "result": "observé",
+      "check": "Aucune erreur contenant Uncaught n’est relevée dans le journal du dernier parcours de banque consulté. Cela ne constitue pas une inspection exhaustive de tous les journaux ou de tous les modules."
+    }
+  ],
+  "not_verified": [
+    "Connexion e-mail réelle, confirmation d’inscription et expiration de jetons sur Supabase hébergé.",
+    "Synchronisation entre deux appareils réels et interruptions réseau réelles du serveur distant.",
+    "Exécution exhaustive des deux scénarios R1, de tous les mini-jeux et des douze missions historiques pendant cette intégration.",
+    "Services en ligne des autres modules dans la nouvelle base de test.",
+    "Tests de charge, revue d’accessibilité complète et validation scientifique ou pédagogique par l’équipe."
+  ]
+}

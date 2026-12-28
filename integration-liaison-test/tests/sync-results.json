@@ -1,0 +1,22 @@
+{
+  "passed": 16,
+  "failed": 0,
+  "checks": [
+    "new device restores cloud progress before game starts",
+    "restore does not write an empty progress record",
+    "existing local progress uploads when cloud is empty",
+    "offline edits remain queued locally",
+    "queued edits upload after connectivity returns",
+    "acknowledged metadata survives controller recreation",
+    "JSONB key ordering does not create a false conflict",
+    "another device revision blocks silent overwrite",
+    "server data preserved during conflict",
+    "explicit cloud choice restores selected server version",
+    "replaced local version retained in a recovery copy",
+    "legacy local and cloud versions require a human choice",
+    "explicit local choice uses latest server revision precondition",
+    "only the three game progress stores may synchronize",
+    "closed session cannot enqueue or save progress",
+    "typing during a save does not lose the newer local snapshot"
+  ]
+}

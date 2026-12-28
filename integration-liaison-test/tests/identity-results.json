@@ -1,0 +1,21 @@
+{
+  "engine": "PGlite 0.6.4 / PostgreSQL WASM",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Optional empty-project identity scaffold and manual first-admin template; fake users, no hosted Auth",
+  "checks": [
+    "signup trigger creates minimal profiles",
+    "profile RLS exposes only own profile",
+    "existing profile fields remain editable",
+    "signup metadata and professional status grant no teaching rights",
+    "profile identity column cannot be changed",
+    "optional scaffold does not invent course write rights",
+    "updating another profile leaves it unchanged",
+    "optional scaffold refuses an existing PSYLAB identity schema",
+    "administrator template refuses its placeholder UUID",
+    "failed bootstrap leaves no role grant",
+    "explicit test account can bootstrap first administrator",
+    "bootstrap audit does not invent an authenticated operator",
+    "administrator is not automatically a scientific reviewer"
+  ]
+}

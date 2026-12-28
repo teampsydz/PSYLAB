@@ -1,0 +1,19 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "scope": "Test origin/database/account guards and server-derived capability behavior",
+  "checks": [
+    "disabled integration makes no backend request",
+    "production base configuration rejected",
+    "production site origin rejected by default",
+    "known production database reference rejected",
+    "missing test project URL reported",
+    "server environment must confirm test mode",
+    "server account mismatch rejected",
+    "user metadata cannot confer administrative rights",
+    "capabilities come from recognized server roles",
+    "Cloudflare PSYLAB preview origin accepted with test backend",
+    "explicit test origin can be configured",
+    "closed session cannot read progress or retain privileges"
+  ]
+}

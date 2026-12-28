@@ -1,0 +1,298 @@
+{
+  "id": "LL-001",
+  "title": "Un changement brutal",
+  "ward": "Pneumologie",
+  "room": "Chambre 12",
+  "level": 2,
+  "patient": "M. A., 76 ans",
+  "intro": "Hospitalisé pour pneumonie. Depuis hier soir, il refuse le masque à oxygène et dit voir des insectes. L’équipe demande « un traitement pour le calmer ».",
+  "call": "Clarifier le changement de comportement, sa chronologie, les constantes et les risques immédiats ; aider l’équipe à traiter la cause plutôt que seulement l’agitation.",
+  "anchors": [
+    "Syndrome confusionnel",
+    "Facteurs somatiques et iatrogènes",
+    "Éléments à relativiser"
+  ],
+  "docs": [
+    [
+      "Transmissions",
+      "IDE de nuit",
+      [
+        [
+          "À 18 h il conversait normalement ; à 23 h il ne reconnaissait plus sa chambre. Au matin, il est à nouveau plus lucide.",
+          0,
+          "Installation aiguë et fluctuation : arguments majeurs."
+        ],
+        [
+          "Il dit avoir vu des insectes sur les draps.",
+          2,
+          "Hallucinations visuelles compatibles avec un delirium, mais non spécifiques ; elles ne suffisent pas au diagnostic."
+        ]
+      ]
+    ],
+    [
+      "Examen au lit",
+      "Observation psychiatrique",
+      [
+        [
+          "Ne parvient pas à maintenir son attention lors d’une consigne simple ; perd régulièrement le fil.",
+          0,
+          "L’inattention est centrale dans le delirium."
+        ],
+        [
+          "Il est inquiet et cherche à rentrer chez lui.",
+          -1,
+          "Cette inquiétude peut être compréhensible et n’est pas discriminante isolément."
+        ]
+      ]
+    ],
+    [
+      "Courbe clinique",
+      "Dossier somatique",
+      [
+        [
+          "Pneumonie fébrile ; SpO₂ à 88 % malgré l’oxygène prescrit, nouvelle désaturation.",
+          1,
+          "Hypoxémie et infection : facteurs précipitants et urgence somatique."
+        ],
+        [
+          "Natrémie : 132 mmol/L ; à interpréter selon la chronologie et le contexte.",
+          1,
+          "Un trouble métabolique peut contribuer ; il ne suffit pas à expliquer le tableau."
+        ]
+      ]
+    ],
+    [
+      "Ordonnance et entourage",
+      "Pharmacie / proche",
+      [
+        [
+          "Hydroxyzine ajoutée le soir pour l’insomnie.",
+          1,
+          "La charge anticholinergique peut contribuer au delirium."
+        ],
+        [
+          "Son épouse décrit une autonomie habituelle, sans hallucinations anciennes.",
+          0,
+          "Le changement par rapport à l’état de base renforce le diagnostic."
+        ]
+      ]
+    ]
+  ],
+  "actions": [
+    [
+      "Alerter immédiatement l’équipe pour réévaluer l’oxygénation et la stabilité somatique.",
+      0,
+      "La désaturation prime sur la résolution du puzzle."
+    ],
+    [
+      "Rechercher et traiter les facteurs déclenchants avec les somaticiens ; réviser les médicaments.",
+      0,
+      "Le traitement étiologique est central."
+    ],
+    [
+      "Réorientation, environnement calme, lunettes, présence rassurante, sommeil préservé.",
+      1,
+      "Mesures non pharmacologiques individualisées, dès que possible."
+    ],
+    [
+      "Réévaluer attention, vigilance et sécurité ; transmettre et convenir d’un suivi.",
+      1,
+      "Le delirium fluctue : réévaluations nécessaires."
+    ],
+    [
+      "Conclure à une psychose primaire sur les seules hallucinations.",
+      2,
+      "Les hallucinations sont non spécifiques."
+    ],
+    [
+      "Prescrire systématiquement un sédatif pour supprimer les manifestations.",
+      2,
+      "Pas de sédation systématique : indications et risques doivent être évalués."
+    ]
+  ],
+  "diagnosis": "Delirium probablement multifactoriel, avec hypoxémie à réévaluer immédiatement.",
+  "summary": "L’inattention fluctuante, le changement aigu et la rupture avec l’état habituel priment sur les hallucinations. L’infection, l’hypoxémie, les perturbations métaboliques et la charge médicamenteuse peuvent s’additionner. L’avis doit préciser l’urgence somatique, les mesures de soutien et la réévaluation.",
+  "pitfall": "Ne pas confondre agitation ou hallucinations avec psychose primaire. Une prise en charge symptomatique ne remplace jamais la recherche étiologique.",
+  "refs": [
+    [
+      "ACLP — Delirium, révision 25/02/2025, p. 1–3",
+      "https://clpsychiatry.org/training-career/resident-information/c-l-how-to-guides-for-psychiatry-residents/"
+    ],
+    [
+      "NICE CG103 — recommandations sur le delirium",
+      "https://www.nice.org.uk/guidance/cg103/chapter/Recommendations"
+    ],
+    [
+      "Oh et al., JAMA 2017",
+      "https://doi.org/10.1001/jama.2017.12067"
+    ]
+  ],
+  "status": "Brouillon assisté par IA — validation clinique indépendante requise",
+  "fiction": true,
+  "gameAnchors": [
+    "Indices syndromiques",
+    "Facteurs somatiques et iatrogènes",
+    "Manifestations peu spécifiques"
+  ],
+  "dialogues": [
+    [
+      "Médecin",
+      "Dr du service",
+      [
+        [
+          "Que souhaitez-vous obtenir de notre avis ?",
+          "Nous avons besoin de comprendre ce changement aigu et de sécuriser les soins, pas seulement de calmer le patient.",
+          1,
+          "La demande doit être reformulée et l’urgence somatique traitée en parallèle."
+        ],
+        [
+          "Quel est son état respiratoire actuel ?",
+          "La désaturation persiste malgré l’oxygène ; l’équipe médicale est en train de le réévaluer.",
+          1,
+          "La sécurité respiratoire est prioritaire."
+        ]
+      ]
+    ],
+    [
+      "Infirmière",
+      "IDE de garde",
+      [
+        [
+          "Comment a-t-il évolué pendant la garde ?",
+          "Il répondait correctement puis, à quelques heures d’intervalle, ne savait plus où il était.",
+          0,
+          "Fluctuation de l’attention et de la conscience."
+        ],
+        [
+          "Qu’est-ce qui l’apaise ?",
+          "Il est plus rassuré quand on lui explique où il est et quand son épouse est présente.",
+          2,
+          "Les repères et la présence familière peuvent aider ; ils ne prouvent pas une étiologie."
+        ]
+      ]
+    ],
+    [
+      "Patient",
+      "M. A.",
+      [
+        [
+          "Pouvez-vous me dire où nous sommes ?",
+          "Chez moi… non, à l’hôpital peut-être. Je n’arrive pas à me concentrer.",
+          0,
+          "Désorientation et difficulté attentionnelle."
+        ],
+        [
+          "Qu’est-ce qui vous inquiète ?",
+          "Ces insectes sur les draps me font peur.",
+          2,
+          "Le vécu perceptif mérite d’être pris au sérieux sans conclure à une psychose primaire."
+        ]
+      ]
+    ],
+    [
+      "Entourage",
+      "Son épouse",
+      [
+        [
+          "Comment allait-il avant l’hospitalisation ?",
+          "Il gérait ses affaires seul. Ce changement est apparu à l’hôpital.",
+          0,
+          "L’état de base et la rupture aiguë sont essentiels."
+        ],
+        [
+          "Quels repères pouvons-nous lui apporter ?",
+          "Il porte des lunettes de lecture ; elles sont restées à la maison.",
+          1,
+          "Corriger la privation sensorielle fait partie des mesures de soutien."
+        ]
+      ]
+    ]
+  ],
+  "alternatives": {
+    "100": [
+      1
+    ],
+    "101": [
+      1
+    ],
+    "110": [
+      0
+    ],
+    "111": [
+      2
+    ],
+    "120": [
+      0
+    ],
+    "121": [
+      2
+    ],
+    "130": [
+      0
+    ],
+    "131": [
+      1
+    ]
+  },
+  "differential": {
+    "hypotheses": [
+      "Delirium",
+      "Psychose primaire",
+      "Trouble neurocognitif préexistant"
+    ],
+    "rows": [
+      {
+        "id": 0,
+        "expected": [
+          "+",
+          "-",
+          "?"
+        ]
+      },
+      {
+        "id": 2,
+        "expected": [
+          "+",
+          "-",
+          "?"
+        ]
+      },
+      {
+        "id": 4,
+        "expected": [
+          "+",
+          "?",
+          "?"
+        ]
+      },
+      {
+        "id": 7,
+        "expected": [
+          "+",
+          "?",
+          "-"
+        ]
+      }
+    ]
+  },
+  "tool": {
+    "title": "Attention et vigilance",
+    "items": [
+      [
+        "Évaluer la concentration",
+        "Perd le fil d’une consigne simple.",
+        2
+      ],
+      [
+        "Comparer les observations dans le temps",
+        "Alternance de périodes lucides et confuses.",
+        0
+      ],
+      [
+        "Vérifier les constantes avec l’équipe",
+        "Désaturation persistante signalée.",
+        4
+      ]
+    ]
+  }
+}
