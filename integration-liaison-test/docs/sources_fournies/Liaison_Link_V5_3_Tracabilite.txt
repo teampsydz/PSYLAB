@@ -1,0 +1,34 @@
+PSYLAB — LIAISON LINK V5.3 | ATELIER ÉDITORIAL
+Journal de développement — 27 décembre 2026
+
+OBJECTIF
+Préparer les R1 à leurs premiers avis de psychiatrie de liaison sous supervision. Corriger le blocage signalé lors de l'utilisation de la V5.2, sans abaisser le niveau clinique, et faciliter la production collective de scénarios.
+
+CONTRIBUTIONS ET TRANSPARENCE
+L'équipe porte les orientations pédagogiques, le corpus, les arbitrages et la responsabilité scientifique. Le recours à l'IA générative (ChatGPT, OpenAI) est déclaré : assistance au développement informatique, aux adaptations de l'interface, au mécanisme d'évaluation formative et à la documentation de cette version. Les dialogues et corrections sont prédéfinis ; aucune API d'IA ni génération en temps réel. Le gabarit JSON est destiné à un usage éventuel avec un outil externe d'IA, sans transmission automatique de données.
+
+MODIFICATIONS V5.3
+1. Progression : premier arbitrage enregistré ; distinction visuelle entre priorité, complément et choix à revoir ; possibilité de consulter le corrigé puis de poursuivre, même si des démarches sont omises. Le corrigé ne renseigne pas automatiquement l'avis simulé. Les omissions restent visibles au bilan. Les deux scénarios et les choix cliniques V5.2 sont conservés.
+2. Atelier : création d'un gabarit vierge ou variante d'une mission existante, difficulté cible indicative 1–4, objectifs et déclaration d'assistance IA, éditeur structuré avec JSON facultatif, vérification de structure, aperçu isolé.
+3. Circuit éditorial : brouillon, en relecture, à corriger, validation déclarée, publication locale. La déclaration de relecture nécessite un relecteur, un compte rendu et une attestation. Les changements enregistrés créent une nouvelle révision et retirent la publication ; la relecture est à renouveler. Le contrôle de structure et la présence des champs ne constituent pas une validation médicale.
+4. Bibliothèque locale : les missions publiées complètent le catalogue sur le même navigateur, en restant distinctes des douze missions de référence. Retrait de la bibliothèque possible. Les douze missions initiales ne sont pas réécrites.
+5. Import/export : JSON d'une mission, banque locale, références initiales dans l'archive d'export, journal et gabarit pour IA. Les réimportations créent de nouveaux identifiants et des brouillons, sans transférer les approbations. Migration explicite des anciens brouillons V4 si accessibles au navigateur. Aucun transfert automatique de progression V5.2 vers V5.3.
+
+LIMITES ET GOUVERNANCE
+Stockage local au navigateur, pas de serveur, pas de comptes enseignants ni de vérification de l'identité ou de l'indépendance du relecteur, pas de synchronisation entre appareils. Les signatures sont déclaratives ; ne pas les présenter comme un visa institutionnel. L'atelier utilise le format fixe du moteur avancé : quatre documents (deux indices chacun), quatre interlocuteurs (deux échanges chacun), six interventions, trois axes de raisonnement, outils et différentiel. Les niveaux ne sont pas calibrés et les missions de l'atelier ne sont pas automatiquement converties en chapitres du parcours R1. Sauvegarder régulièrement les exports JSON. Ne saisir aucune donnée personnelle ou médicale réelle. Aucune validation scientifique nouvelle n'a été réalisée. La charte collective et les références V5.2 sont conservées. Pas de modification de PSYLAB en production ni du tableau de pilotage.
+
+TESTS
+Chromium automatisé, HTML injecté et stockage simulé (accès direct au fichier bloqué dans l'environnement de test). Les scénarios R1 ont été parcourus ; l'atelier a été testé avec des fixtures fictives et des déclarations exclusivement techniques, non médicales. Ces fixtures ne figurent pas dans le fichier livré. La mission locale a été ouverte et son accès au débriefing vérifié ; pas de nouvelle exécution intégrale des douze missions historiques. La persistance réelle après fermeture et les tests utilisateurs restent à effectuer.
+
+EMPREINTES SHA-256
+V5.2 : 64fad8b2000114d6e2402e3941d85bb1a4e15059f6a9d0316db366b34ad559e5
+V5.3 : c014381ec130d3f8be87ab88c9dc1c32db34515d2ece80ad974ea8bbec31bb97
+
+8aa9d81e4ef75d2543abb46582606e241a32e27bf14d262fdbfad2cbbe62f632  Liaison_Link_V2.html
+0b472bb442f7c0278a7e9c092c7f4535ae55a5d31c940cf87bf04d9bebe80465  Liaison_Link_V3.html
+5478bdc92f932e0e881c85b71e745d6af74715c7564fe84f6d09cfecc75a9415  Liaison_Link_V3_1.html
+fc4af6f2d08bfb8bd988464af0017d4a995b62f51f0ba146a452cadeb8e8b0cd  Liaison_Link_V4.html
+9cf64648066c50e6c69d45d795e8c3c5eccbbf26a681cb7a66e3efd224af6101  Liaison_Link_V4_1.html
+e5c0c249fe6f3d885a96b28bcc95e8a60e39e05fd4a79cbd71f8333eab7a2c07  Liaison_Link_V5.html
+808b1beeaee0e029ba3b9c0260b0e8520144178d2cebde95ba9445a8a7ed79f6  Liaison_Link_V5_1.html
+64fad8b2000114d6e2402e3941d85bb1a4e15059f6a9d0316db366b34ad559e5  Liaison_Link_V5_2.html

@@ -1,0 +1,7 @@
+Archives HTML précédentes intactes (SHA-256).
+Stockage testé en mémoire simulée.
+Démo : choix erroné, corrigé, puzzle abandonné avec corrigé, passage à l’étape suivante, omissions au bilan, avis non complété, pas de progression enregistrée : OK.
+Deux parcours R1 complets, premier arbitrage conservé : OK.
+Atelier : gabarit incomplet bloqué à la publication, adaptation, sauvegarde, relecture, demande de corrections, attestation, publication locale, lancement et aperçu isolé : OK.
+Export banque, refus JSON invalide, réimport en brouillons, révision invalidant publication, intégrité des 12 missions : OK.
+Mobile 390 px : aucun débordement horizontal. Erreurs JavaScript : 0.
