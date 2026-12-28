@@ -99,3 +99,19 @@ Le journal éditorial ne vaut donc pas un dispositif complet de recherche.
 1. les éléments effectivement exécutés et observés ;
 2. les déclarations de validation scientifique conservées par le système ;
 3. les vérifications distantes et humaines encore à réaliser.
+
+## Raccordement hébergé — 28 décembre 2026
+
+La base GitHub a ensuite été vérifiée (`402ca4e…`), l’intégration enregistrée
+sur `liaison-central-test`, puis le projet Supabase distinct `iaafqfoxssgyxsxidnjk`
+a été créé après choix de l’organisation par l’utilisatrice. Les migrations
+`000` et `001` ont été exécutées via le connecteur Supabase. L’assistance
+ChatGPT/Codex a préparé et appliqué ces opérations techniques et les contrôles
+SQL/HTTP. Les actions navigateur ont raccordé l’URL de retour au seul aperçu
+Cloudflare de test. Aucun abonnement payant ni donnée de production transférée.
+
+Ces opérations hébergées postérieures complètent les essais locaux décrits
+plus haut. Elles ne constituent pas une validation clinique ou une évaluation
+de recherche. Aucun compte d’essai, droit enseignant ou avis scientifique n’a
+encore été créé dans cette base distante. La création du compte personnel
+requiert la saisie confidentielle du mot de passe par son titulaire.
