@@ -36,7 +36,13 @@ for(const name of ['arcade/index.html','arcade/bank.html','arcade/liaison-link/i
  check(true,'local script and style dependencies resolve: '+name);
 }
 const cfg=readFileSync(join(site,'psylab-config.js'),'utf8');
-check(cfg.includes("environment:'test'")&&cfg.includes("url:''")&&cfg.includes("anonKey:''"),'test site ships with no production URL or key');
+const configContext={window:{}};
+new Script(cfg,{filename:'psylab-config.js'}).runInNewContext(configContext);
+const publicConfig=configContext.window.PSYLAB_CONFIG||{},publicKey=publicConfig.publishableKey||publicConfig.anonKey||'';
+const testRef=(publicConfig.url||'').match(/^https:\/\/([a-z0-9]{20})\.supabase\.co$/)?.[1];
+let publicKeyValid=publicKey.startsWith('sb_publishable_');
+if(!publicKeyValid&&publicKey.split('.').length===3){try{const claims=JSON.parse(Buffer.from(publicKey.split('.')[1],'base64url'));publicKeyValid=claims.role==='anon'&&claims.ref===testRef}catch{}}
+check(publicConfig.environment==='test'&&((!publicConfig.url&&!publicKey)||(testRef&&testRef!=='wvtwnnxgdvvikfbgmmfk'&&publicKeyValid)),'test configuration is empty or uses a distinct Supabase project with a public key');
 const profile=readFileSync(join(site,'profile.html'),'utf8');
 check(profile.includes('profile-v68.js')&&profile.includes('arcade/ll-profile.js'),'original profile behavior and additive Liaison card both present');
 writeFileSync(new URL('./static-results.json',import.meta.url),JSON.stringify({passed:checks.length,failed:0,scope:'Source preservation, original game integrity, new dependencies and syntax; not end-to-end testing of other modules',siteFiles:files.length,unchangedOriginalFiles:unchanged,changedExistingFiles:[...changed],checks},null,2));

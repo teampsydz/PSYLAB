@@ -201,7 +201,7 @@
     "local script and style dependencies resolve: arcade/liaison-link/index.html",
     "unique HTML identifiers: profile.html",
     "local script and style dependencies resolve: profile.html",
-    "test site ships with no production URL or key",
+    "test configuration is empty or uses a distinct Supabase project with a public key",
     "original profile behavior and additive Liaison card both present"
   ]
 }
