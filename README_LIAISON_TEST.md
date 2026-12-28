@@ -3,10 +3,16 @@
 Ce dossier contient la plateforme complète issue du dernier ZIP PSYLAB fourni,
 avec l’intégration centralisée de Liaison Link dans Psy Arcade.
 
-La configuration de connexion est volontairement vide. Renseigner un projet
-Supabase **de test distinct** dans `psylab-config.js`, puis installer les migrations
-de l’archive de livraison selon son guide d’installation. Ne pas remettre ici la
-configuration de production.
+Le 28 décembre 2026, la branche `liaison-central-test` a été raccordée au projet
+Supabase gratuit **PSYLAB — Test** (`iaafqfoxssgyxsxidnjk`), distinct de la production.
+Les migrations `000` et `001` sont installées. La clé présente dans
+`psylab-config.js` est une clé publique publishable. Ne pas remettre ici la
+configuration de production. Les comptes de test restent à créer ; ils ne
+reprennent pas les comptes de production.
+
+Aperçu : https://liaison-central-test.psylab.pages.dev/
+
+État détaillé : `integration-liaison-test/verification-supabase-test.json`.
 
 Les anciens README ont été conservés pour ne pas modifier les autres modules.
 Leurs consignes de déploiement et de conservation de l’ancien fichier de
